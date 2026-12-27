@@ -20,7 +20,6 @@
 import 'dart:async';
 
 import 'package:flutter_hooks/flutter_hooks.dart';
-import 'package:flutter_svg/svg.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:sliver_tools/sliver_tools.dart';
@@ -425,7 +424,7 @@ class _ContainerHeader extends StatelessWidget {
       // See [BrandHeader]: the mark needs room inside the tile, and 60 in a
       // 96 tile with 18 of padding leaves it none.
       child: Center(
-        child: SvgPicture.asset('assets/icon/icon.svg', width: 48, height: 48),
+        child: Image.asset('assets/icon/icon.png', width: 48, height: 48),
       ),
     );
   }

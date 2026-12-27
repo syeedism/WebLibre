@@ -22,6 +22,7 @@ import 'dart:async';
 import 'package:flutter/services.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:weblibre/core/design/brand_theme.dart';
 import 'package:weblibre/core/design/window_size_class.dart';
 import 'package:weblibre/core/logger.dart';
 import 'package:weblibre/core/providers/app_localizations.dart';
@@ -235,15 +236,15 @@ class StartupPhaseHost extends HookWidget {
   }
 }
 
-/// Derived once per process: [ColorScheme.fromSeed] runs the Material tonal
-/// palette derivation, and the shell below rebuilds on every phase change.
-final ThemeData _startupLightTheme = ThemeData(useMaterial3: true);
+/// Built once per process; the shell below rebuilds on every phase change.
+/// The HourBrowse brand colours, so the startup screens match the app.
+final ThemeData _startupLightTheme = ThemeData(
+  useMaterial3: true,
+  colorScheme: BrandTheme.light,
+);
 final ThemeData _startupDarkTheme = ThemeData(
   useMaterial3: true,
-  colorScheme: ColorScheme.fromSeed(
-    seedColor: Colors.blue,
-    brightness: Brightness.dark,
-  ),
+  colorScheme: BrandTheme.dark,
 );
 
 /// A minimal app shell for the phases before the real app can be built.

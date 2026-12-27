@@ -989,12 +989,14 @@
                 "javascript.options.wasm_optimizingjit": {
                     "value": false,
                     "title": "Disable WebAssembly optimizing JIT",
-                    "description": "Disables WASM-Ion (BaldrMonkey) JIT while keeping WebAssembly functional"
+                    "description": "Disables WASM-Ion (BaldrMonkey) JIT while keeping WebAssembly functional",
+                    "requireUserOptIn": true
                 },
                 "javascript.options.native_regexp": {
                     "value": false,
                     "title": "Disable native regexp JIT",
-                    "description": "Disables irregexp JIT for regex evaluation, reducing attack surface from regex exploits"
+                    "description": "Disables irregexp JIT for regex evaluation, reducing attack surface from regex exploits",
+                    "requireUserOptIn": true
                 },
                 "javascript.options.jithints": {
                     "value": false,
@@ -1095,12 +1097,14 @@
                 "fission.webContentIsolationStrategy": {
                     "value": 1,
                     "title": "Isolate every site in its own process",
-                    "description": "Gives each site-origin a dedicated content process instead of only isolating sites Gecko considers high value"
+                    "description": "Gives each site-origin a dedicated content process instead of only isolating sites Gecko considers high value",
+                    "requireUserOptIn": true
                 },
                 "dom.ipc.processCount.webIsolated": {
                     "value": 4,
                     "title": "Allow more isolated content processes per origin",
-                    "description": "Improves site isolation at the cost of higher memory usage"
+                    "description": "Improves site isolation at the cost of higher memory usage",
+                    "requireUserOptIn": true
                 },
                 "javascript.options.spectre.disable_for_isolated_content": {
                     "value": false,

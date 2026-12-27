@@ -78,7 +78,7 @@ class IntentGatekeeperDialog extends HookConsumerWidget {
                   ),
                   spans: [
                     TextSpan(text: displayName, style: bold),
-                    TextSpan(text: 'WebLibre', style: bold),
+                    TextSpan(text: 'HourBrowse', style: bold),
                   ],
                 ),
               ),

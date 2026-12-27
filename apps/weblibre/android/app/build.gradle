@@ -62,6 +62,13 @@ android {
             enableImpeller: "false",
             enableHcpp: project.findProperty("enableHcpp") ?: "true",
         ]
+
+        // HourBrowse preview builds (.github/workflows/preview.yml): a package
+        // name of their own, so a preview installs next to an existing install
+        // instead of clashing with its signature.
+        if (project.hasProperty("previewBuild")) {
+            applicationIdSuffix ".preview"
+        }
     }
 
     // Two dimensions (plans/APP_UPDATER_IMPLEMENTATION_PLAN.md, D1/D3):
@@ -96,13 +103,13 @@ android {
 
         stable {
             dimension "track"
-            manifestPlaceholders = [appName: "WebLibre", enableImpeller: "false"]
+            manifestPlaceholders = [appName: "HourBrowse", enableImpeller: "false"]
             buildConfigField "String", "TRACK", '"stable"'
             buildConfigField "String", "RENDERER", '"skia"'
         }
         stableImpeller {
             dimension "track"
-            manifestPlaceholders = [appName: "WebLibre (Impeller)", enableImpeller: "true"]
+            manifestPlaceholders = [appName: "HourBrowse (Impeller)", enableImpeller: "true"]
             buildConfigField "String", "TRACK", '"stable"'
             buildConfigField "String", "RENDERER", '"impeller"'
         }
@@ -110,7 +117,7 @@ android {
             dimension "track"
             applicationIdSuffix ".alpha"
             versionNameSuffix "-alpha"
-            manifestPlaceholders = [appName: "WebLibre Alpha", enableImpeller: "true"]
+            manifestPlaceholders = [appName: "HourBrowse Alpha", enableImpeller: "true"]
             buildConfigField "String", "TRACK", '"alpha"'
             buildConfigField "String", "RENDERER", '"skia"'
         }
@@ -118,7 +125,7 @@ android {
             dimension "track"
             applicationIdSuffix ".alpha"
             versionNameSuffix "-alpha"
-            manifestPlaceholders = [appName: "WebLibre Alpha (Impeller)", enableImpeller: "true"]
+            manifestPlaceholders = [appName: "HourBrowse Alpha (Impeller)", enableImpeller: "true"]
             buildConfigField "String", "TRACK", '"alpha"'
             buildConfigField "String", "RENDERER", '"impeller"'
         }

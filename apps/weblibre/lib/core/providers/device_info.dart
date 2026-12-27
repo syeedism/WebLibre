@@ -37,6 +37,8 @@ class AndroidDeviceInfo extends _$AndroidDeviceInfo {
       sdkInt: androidInfo.version.sdkInt,
       manufacturer: androidInfo.manufacturer,
       model: androidInfo.model,
+      isLowRamDevice: androidInfo.isLowRamDevice,
+      physicalRamMb: androidInfo.physicalRamSize,
     );
   }
 }
@@ -46,11 +48,24 @@ class AndroidDeviceInfoData {
   final String manufacturer;
   final String model;
 
+  /// Android's own low-RAM flag (Android Go and similar devices).
+  final bool isLowRamDevice;
+
+  /// Total RAM in MB, as Android reports it (a little under the nominal size).
+  final int physicalRamMb;
+
   const AndroidDeviceInfoData({
     required this.sdkInt,
     required this.manufacturer,
     required this.model,
+    this.isLowRamDevice = false,
+    this.physicalRamMb = 0,
   });
+
+  /// Phones with 4 GB of RAM or less, where HourBrowse trims engine and image
+  /// caches. A nominal 4 GB phone reports around 3.6 to 3.8 GB.
+  bool get isLowMemory =>
+      isLowRamDevice || (physicalRamMb > 0 && physicalRamMb <= 4608);
 
   String get deviceName => '$manufacturer $model';
 }
