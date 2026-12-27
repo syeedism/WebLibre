@@ -71,7 +71,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get profileCopy_secretDataDescription =>
-      'inicio de sesión de la cuenta de WebLibre, configuración de sincronización y datos de proxy';
+      'inicio de sesión de la cuenta de HourBrowse, configuración de sincronización y datos de proxy';
 
   @override
   String get profileCopy_cannotBeUndone => 'Esta acción no se puede deshacer.';
@@ -81,27 +81,27 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get profileCopy_restartsToWork =>
-      'WebLibre tiene que reiniciarse para hacer esto.';
+      'HourBrowse tiene que reiniciarse para hacer esto.';
 
   @override
   String get profileCopy_asksPasswordAfterRestart =>
-      'Tras reiniciarse, WebLibre pide la contraseña del archivo de copia de seguridad.';
+      'Tras reiniciarse, HourBrowse pide la contraseña del archivo de copia de seguridad.';
 
   @override
   String get profileCopy_reopenToContinue =>
-      'Cierra WebLibre y vuelve a abrirlo.';
+      'Cierra HourBrowse y vuelve a abrirlo.';
 
   @override
   String get profileCopy_signedInFromBackup =>
-      'El perfil restaurado usa la cuenta de WebLibre de la copia de seguridad.';
+      'El perfil restaurado usa la cuenta de HourBrowse de la copia de seguridad.';
 
   @override
   String get profileCopy_olderBackupKeepsCredentials =>
-      'Una copia de seguridad creada con una versión anterior de WebLibre no contiene ninguno de estos datos, y el perfil conserva los que tiene ahora.';
+      'Una copia de seguridad creada con una versión anterior de HourBrowse no contiene ninguno de estos datos, y el perfil conserva los que tiene ahora.';
 
   @override
   String profileCopy_restartCouldNotBeScheduled(String nothingChanged) {
-    return 'WebLibre no pudo programar el reinicio necesario para esta operación. $nothingChanged';
+    return 'HourBrowse no pudo programar el reinicio necesario para esta operación. $nothingChanged';
   }
 
   @override
@@ -182,7 +182,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get about_githubTitle => 'GitHub';
 
   @override
-  String get account_screenTitle => 'Cuenta de WebLibre';
+  String get account_screenTitle => 'Cuenta de HourBrowse';
 
   @override
   String get account_searchHint => 'Buscar en los ajustes de la cuenta';
@@ -210,7 +210,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get account_sectionEncryptedSync => 'Sincronización cifrada';
 
   @override
-  String get account_signInTitle => 'Iniciar sesión en la cuenta de WebLibre';
+  String get account_signInTitle => 'Iniciar sesión en la cuenta de HourBrowse';
 
   @override
   String get account_signInKeywords =>
@@ -325,12 +325,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String account_adoptBodyUsable(String name) {
-    return 'WebLibre conservó un inicio de sesión de $name de antes de que los perfiles tuvieran cuentas independientes. No procede de una copia de seguridad y nada en este dispositivo indica a qué perfil pertenecía, así que WebLibre no intentará adivinarlo.';
+    return 'HourBrowse conservó un inicio de sesión de $name de antes de que los perfiles tuvieran cuentas independientes. No procede de una copia de seguridad y nada en este dispositivo indica a qué perfil pertenecía, así que HourBrowse no intentará adivinarlo.';
   }
 
   @override
   String get account_adoptBodyUnusable =>
-      'WebLibre conservó un inicio de sesión de antes de que los perfiles tuvieran cuentas independientes, pero los datos guardados están dañados y no sirven para iniciar sesión. La única forma de recuperarlo es volver a iniciar sesión; al quitarlo desaparece este mensaje.';
+      'HourBrowse conservó un inicio de sesión de antes de que los perfiles tuvieran cuentas independientes, pero los datos guardados están dañados y no sirven para iniciar sesión. La única forma de recuperarlo es volver a iniciar sesión; al quitarlo desaparece este mensaje.';
 
   @override
   String get account_adoptRetryError =>
@@ -373,7 +373,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get account_completeSignInInApp =>
-      'Completa el inicio de sesión en WebLibre';
+      'Completa el inicio de sesión en HourBrowse';
 
   @override
   String get account_tooltipSignOut => 'Cerrar sesión';
@@ -383,7 +383,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get account_signOutConfirmContent =>
-      '¿Seguro que quieres cerrar sesión en tu cuenta de WebLibre?';
+      '¿Seguro que quieres cerrar sesión en tu cuenta de HourBrowse?';
 
   @override
   String get account_resetSyncKeyTitle =>
@@ -813,7 +813,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String addons_removeConfirmContent(String name) {
-    return '¿Quitar $name de WebLibre?';
+    return '¿Quitar $name de HourBrowse?';
   }
 
   @override
@@ -837,7 +837,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get addons_switchEnabledSubtitleAllow =>
-      'Permitir que esta extensión se ejecute en WebLibre.';
+      'Permitir que esta extensión se ejecute en HourBrowse.';
 
   @override
   String get addons_switchEnabledSubtitleCannot =>
@@ -877,7 +877,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get addons_menuFilterListsSubtitle =>
-      'Gestiona las listas de filtros y activa los filtros recomendados por WebLibre';
+      'Gestiona las listas de filtros y activa los filtros recomendados por HourBrowse';
 
   @override
   String get addons_permissionsTitle => 'Permisos';
@@ -1080,7 +1080,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get addons_statusUnsupported =>
-      'Esta extensión está instalada, pero WebLibre no la admite actualmente.';
+      'Esta extensión está instalada, pero HourBrowse no la admite actualmente.';
 
   @override
   String get addons_permissionBookmarks => 'Leer y modificar marcadores';
@@ -1218,7 +1218,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get appLinks_dialogBody =>
-      'Este enlace lo gestiona una aplicación ajena a WebLibre.';
+      'Este enlace lo gestiona una aplicación ajena a HourBrowse.';
 
   @override
   String appLinks_dialogRememberFor(String scope) {
@@ -1297,7 +1297,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get appUpdate_settingsTileSubtitle =>
-      'Buscar e instalar nuevas versiones de WebLibre';
+      'Buscar e instalar nuevas versiones de HourBrowse';
 
   @override
   String get appUpdate_statusSectionTitle => 'Estado';
@@ -1317,7 +1317,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get appUpdate_statusIdle => 'Aún no se ha comprobado';
 
   @override
-  String get appUpdate_statusUpToDate => 'WebLibre está actualizado';
+  String get appUpdate_statusUpToDate => 'HourBrowse está actualizado';
 
   @override
   String appUpdate_lastChecked(String time) {
@@ -1373,7 +1373,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get appUpdate_statusAwaitingPermission =>
-      'Permite que WebLibre instale actualizaciones';
+      'Permite que HourBrowse instale actualizaciones';
 
   @override
   String get appUpdate_statusAwaitingUserAction => 'Esperando confirmación';
@@ -1485,7 +1485,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String appUpdate_installedByOther(String app) {
-    return 'Esta versión la instaló $app. Si $app mantiene WebLibre actualizado, aquí puedes desactivar las comprobaciones automáticas.';
+    return 'Esta versión la instaló $app. Si $app mantiene HourBrowse actualizado, aquí puedes desactivar las comprobaciones automáticas.';
   }
 
   @override
@@ -1510,7 +1510,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get appUpdate_failureRoutingUnavailable =>
-      'La conexión que WebLibre tiene configurada no está disponible, así que no se pueden buscar actualizaciones.';
+      'La conexión que HourBrowse tiene configurada no está disponible, así que no se pueden buscar actualizaciones.';
 
   @override
   String get appUpdate_failureMetadataInvalid =>
@@ -1518,7 +1518,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get appUpdate_failureClientTooOld =>
-      'Esta versión de WebLibre no puede leer la información de actualización actual. Instala manualmente la versión más reciente.';
+      'Esta versión de HourBrowse no puede leer la información de actualización actual. Instala manualmente la versión más reciente.';
 
   @override
   String get appUpdate_failureMetadataExpired =>
@@ -1526,7 +1526,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get appUpdate_failureMetadataRollback =>
-      'El servidor de actualizaciones envió información más antigua que la que WebLibre ya tiene.';
+      'El servidor de actualizaciones envió información más antigua que la que HourBrowse ya tiene.';
 
   @override
   String get appUpdate_failureMetadataPredatesBuild =>
@@ -1558,11 +1558,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get appUpdate_failureApkIdentityMismatch =>
-      'La actualización descargada es para otra compilación de WebLibre y se eliminó.';
+      'La actualización descargada es para otra compilación de HourBrowse y se eliminó.';
 
   @override
   String get appUpdate_failureSignerUntrusted =>
-      'La actualización descargada no está firmada por WebLibre y se eliminó.';
+      'La actualización descargada no está firmada por HourBrowse y se eliminó.';
 
   @override
   String get appUpdate_failureAuthorizationStale =>
@@ -1578,7 +1578,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get appUpdate_failureInstallPermissionDenied =>
-      'WebLibre no tiene permiso para instalar actualizaciones.';
+      'HourBrowse no tiene permiso para instalar actualizaciones.';
 
   @override
   String get appUpdate_failureInstallCancelled => 'Se canceló la instalación.';
@@ -1609,7 +1609,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get appUpdate_failurePlayUnavailable =>
-      'Google Play no puede actualizar WebLibre en este momento.';
+      'Google Play no puede actualizar HourBrowse en este momento.';
 
   @override
   String get appUpdate_failurePlayError =>
@@ -1640,12 +1640,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String appUpdate_announcement(String version) {
-    return 'WebLibre $version está disponible';
+    return 'HourBrowse $version está disponible';
   }
 
   @override
   String get appUpdate_announcementUnknownVersion =>
-      'Hay una actualización de WebLibre disponible';
+      'Hay una actualización de HourBrowse disponible';
 
   @override
   String get appUpdate_announcementView => 'Ver';
@@ -1667,7 +1667,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get appUpdate_permissionDialogBody =>
-      'Android necesita el permiso «Instalar aplicaciones desconocidas» para WebLibre. Solo se usa para las actualizaciones verificadas de WebLibre.';
+      'Android necesita el permiso «Instalar aplicaciones desconocidas» para HourBrowse. Solo se usa para las actualizaciones verificadas de HourBrowse.';
 
   @override
   String get appUpdate_permissionDialogOpenSettings => 'Abrir ajustes';
@@ -1677,11 +1677,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get appUpdate_installDialogBody =>
-      'Android te pedirá que confirmes la actualización. Luego WebLibre se cerrará para instalarla. Vuelve a abrirlo después.';
+      'Android te pedirá que confirmes la actualización. Luego HourBrowse se cerrará para instalarla. Vuelve a abrirlo después.';
 
   @override
   String get appUpdate_installDialogBodyPrivateTabs =>
-      'Android te pedirá que confirmes la actualización. Luego WebLibre se cerrará para instalarla. Vuelve a abrirlo después. Las pestañas privadas se cerrarán.';
+      'Android te pedirá que confirmes la actualización. Luego HourBrowse se cerrará para instalarla. Vuelve a abrirlo después. Las pestañas privadas se cerrarán.';
 
   @override
   String get bangs_menuTitle => 'Bangs';
@@ -1802,7 +1802,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Codifica los espacios como + en lugar de %20. Algunos sitios requieren uno u otro formato.';
 
   @override
-  String get bangs_tooltipOfficialSearch => 'Búsqueda oficial de WebLibre';
+  String get bangs_tooltipOfficialSearch => 'Búsqueda oficial de HourBrowse';
 
   @override
   String get bangs_tooltipCustomizeAsOwn => 'Personalizar como bang propio';
@@ -2367,14 +2367,14 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get browserActions_moveToBackgroundDescription =>
-      'Enviar WebLibre a segundo plano';
+      'Enviar HourBrowse a segundo plano';
 
   @override
   String get browserActions_quitBrowserTitle => 'Salir';
 
   @override
   String get browserActions_quitBrowserDescription =>
-      'Cerrar todas las pestañas y salir de WebLibre';
+      'Cerrar todas las pestañas y salir de HourBrowse';
 
   @override
   String get browserActions_categoryCreate => 'Crear';
@@ -2473,7 +2473,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get browserActions_showAboutTitle => 'Acerca de';
 
   @override
-  String get browserActions_showAboutDescription => 'Acerca de WebLibre';
+  String get browserActions_showAboutDescription => 'Acerca de HourBrowse';
 
   @override
   String get browserActions_newContainerTitle => 'Nuevo contenedor';
@@ -4447,7 +4447,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get browser_freezeWindowsUnknown =>
-      'El contenedor no se congeló porque WebLibre no pudo comprobar qué aplicaciones web y pestañas personalizadas usan su almacenamiento. Vuelve a intentarlo.';
+      'El contenedor no se congeló porque HourBrowse no pudo comprobar qué aplicaciones web y pestañas personalizadas usan su almacenamiento. Vuelve a intentarlo.';
 
   @override
   String get browser_undoWaitsForSiteData =>
@@ -4455,7 +4455,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get browser_resumeFreezeStateUnknown =>
-      'El contenedor no se reanudó porque WebLibre no pudo comprobar qué está congelado. Inténtalo de nuevo.';
+      'El contenedor no se reanudó porque HourBrowse no pudo comprobar qué está congelado. Inténtalo de nuevo.';
 
   @override
   String get browser_freezeBusy =>
@@ -4639,9 +4639,9 @@ class AppLocalizationsEs extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          'El registro de WebLibre de qué contenedores están congelados estaba dañado, así que, por seguridad, congeló los $count contenedores que tienen almacenamiento de cookies propio. Reanuda cada uno cuando quieras que sus sitios vuelvan a ejecutarse.',
+          'El registro de HourBrowse de qué contenedores están congelados estaba dañado, así que, por seguridad, congeló los $count contenedores que tienen almacenamiento de cookies propio. Reanuda cada uno cuando quieras que sus sitios vuelvan a ejecutarse.',
       one:
-          'El registro de WebLibre de qué contenedores están congelados estaba dañado, así que, por seguridad, congeló el contenedor que tiene almacenamiento de cookies propio. Reanúdalo cuando quieras que sus sitios vuelvan a ejecutarse.',
+          'El registro de HourBrowse de qué contenedores están congelados estaba dañado, así que, por seguridad, congeló el contenedor que tiene almacenamiento de cookies propio. Reanúdalo cuando quieras que sus sitios vuelvan a ejecutarse.',
     );
     return '$_temp0';
   }
@@ -4651,7 +4651,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get browser_freezeRecoveryFailed =>
-      'WebLibre no pudo restablecer qué contenedores están congelados, así que por ahora todos los contenedores siguen congelados';
+      'HourBrowse no pudo restablecer qué contenedores están congelados, así que por ahora todos los contenedores siguen congelados';
 
   @override
   String browser_containerDeletionNotFinished(String container) {
@@ -6955,11 +6955,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get splitView_frozenToBeSafeDetail =>
-      'El registro de contenedores congelados de WebLibre estaba dañado. Reanuda para cargar esta pestaña.';
+      'El registro de contenedores congelados de HourBrowse estaba dañado. Reanuda para cargar esta pestaña.';
 
   @override
   String get splitView_frozenRecoveryTitle =>
-      'Congelado hasta que WebLibre restablezca qué contenedores están congelados';
+      'Congelado hasta que HourBrowse restablezca qué contenedores están congelados';
 
   @override
   String get splitView_couldNotOpen => 'No se pudo abrir la vista dividida';
@@ -7073,11 +7073,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get tabs_freezeRecoveryRestoring =>
-      'El registro de WebLibre de qué contenedores están congelados estaba dañado. Hasta que se restablezca, todos los contenedores con almacenamiento de cookies propio permanecen congelados.';
+      'El registro de HourBrowse de qué contenedores están congelados estaba dañado. Hasta que se restablezca, todos los contenedores con almacenamiento de cookies propio permanecen congelados.';
 
   @override
   String get tabs_freezeRecoveryFailed =>
-      'El registro de WebLibre de qué contenedores están congelados estaba dañado y su restablecimiento no terminó. Hasta que termine, todos los contenedores con almacenamiento de cookies propio permanecen congelados.';
+      'El registro de HourBrowse de qué contenedores están congelados estaba dañado y su restablecimiento no terminó. Hasta que termine, todos los contenedores con almacenamiento de cookies propio permanecen congelados.';
 
   @override
   String tabs_deleteContainerLockedTabs(int count) {
@@ -7105,11 +7105,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get tabs_deleteContainerFreezeStateUnknown =>
-      'El contenedor no se eliminó porque WebLibre no pudo comprobar si está congelado. Inténtalo de nuevo.';
+      'El contenedor no se eliminó porque HourBrowse no pudo comprobar si está congelado. Inténtalo de nuevo.';
 
   @override
   String get tabs_deleteContainerWindowsUnknown =>
-      'El contenedor no se eliminó porque WebLibre no pudo comprobar qué aplicaciones web y pestañas personalizadas usan su almacenamiento. Vuelve a intentarlo.';
+      'El contenedor no se eliminó porque HourBrowse no pudo comprobar qué aplicaciones web y pestañas personalizadas usan su almacenamiento. Vuelve a intentarlo.';
 
   @override
   String get tabs_deleteContainerSiteDataPending =>
@@ -7385,8 +7385,8 @@ class AppLocalizationsEs extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          'Tras $count minutos sin usar, contado mientras WebLibre está abierto',
-      one: 'Tras 1 minuto sin usar, contado mientras WebLibre está abierto',
+          'Tras $count minutos sin usar, contado mientras HourBrowse está abierto',
+      one: 'Tras 1 minuto sin usar, contado mientras HourBrowse está abierto',
     );
     return '$_temp0';
   }
@@ -7397,15 +7397,15 @@ class AppLocalizationsEs extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          'Tras $count horas sin usar, contado mientras WebLibre está abierto',
-      one: 'Tras 1 hora sin usar, contado mientras WebLibre está abierto',
+          'Tras $count horas sin usar, contado mientras HourBrowse está abierto',
+      one: 'Tras 1 hora sin usar, contado mientras HourBrowse está abierto',
     );
     return '$_temp0';
   }
 
   @override
   String get tabs_autoFreezeExplanation =>
-      'Congela este contenedor cuando ninguna de sus pestañas se haya usado durante el tiempo que elijas. Solo cuenta el tiempo con WebLibre abierto. Al congelar, se descargan de la memoria sus pestañas y se detiene lo que ejecuta en segundo plano, incluidas las notificaciones, hasta que lo reanudes. Espera mientras una de sus pestañas reproduce contenido multimedia, está en una llamada, tiene una descarga o está en «Mantener activa». El texto escrito lo mantiene en espera hasta que lleve una hora sin usarse; después, el texto puede perderse.';
+      'Congela este contenedor cuando ninguna de sus pestañas se haya usado durante el tiempo que elijas. Solo cuenta el tiempo con HourBrowse abierto. Al congelar, se descargan de la memoria sus pestañas y se detiene lo que ejecuta en segundo plano, incluidas las notificaciones, hasta que lo reanudes. Espera mientras una de sus pestañas reproduce contenido multimedia, está en una llamada, tiene una descarga o está en «Mantener activa». El texto escrito lo mantiene en espera hasta que lleve una hora sin usarse; después, el texto puede perderse.';
 
   @override
   String get tabs_isolatedAppLinkSettings =>
@@ -7854,7 +7854,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Número de trazos que hay que dibujar antes de que aparezcan sugerencias';
 
   @override
-  String get intentGatekeeper_dialogTitle => '¿Abrir el enlace en WebLibre?';
+  String get intentGatekeeper_dialogTitle => '¿Abrir el enlace en HourBrowse?';
 
   @override
   String intentGatekeeper_appIsTryingToOpenLink(
@@ -7981,7 +7981,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get onboarding_welcomeBackTitle => '¡Te damos la bienvenida de nuevo!';
 
   @override
-  String get onboarding_welcomeTitle => 'Te damos la bienvenida a WebLibre';
+  String get onboarding_welcomeTitle => 'Te damos la bienvenida a HourBrowse';
 
   @override
   String get onboarding_modeRestoreTitle =>
@@ -8032,7 +8032,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get onboarding_aiWarningPoint1 =>
-      'WebLibre lee los títulos de tus pestañas abiertas y sugiere a qué contenedor pertenece cada una y qué nombre darle.';
+      'HourBrowse lee los títulos de tus pestañas abiertas y sugiere a qué contenedor pertenece cada una y qué nombre darle.';
 
   @override
   String get onboarding_aiWarningPoint2 =>
@@ -8067,7 +8067,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get onboarding_permissionsNotificationsSubtitle =>
-      'Permite que WebLibre muestre el progreso de las descargas';
+      'Permite que HourBrowse muestre el progreso de las descargas';
 
   @override
   String get onboarding_permissionsDefaultBrowserTitle =>
@@ -8075,7 +8075,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get onboarding_permissionsDefaultBrowserSubtitle =>
-      'Establecer WebLibre como navegador predeterminado';
+      'Establecer HourBrowse como navegador predeterminado';
 
   @override
   String get onboarding_privacyBrowserLanguagesTitle =>
@@ -8111,7 +8111,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get onboarding_webEngineHardeningSubtitle =>
-      'Activa todos los ajustes de seguridad que recomienda WebLibre';
+      'Activa todos los ajustes de seguridad que recomienda HourBrowse';
 
   @override
   String get onboarding_fingerprintProtectionTitle =>
@@ -8167,7 +8167,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Además oculta los avisos de cookies, los botones de redes sociales y otras molestias';
 
   @override
-  String get onboarding_presetTitle => '¿Cuánto debe mostrar WebLibre?';
+  String get onboarding_presetTitle => '¿Cuánto debe mostrar HourBrowse?';
 
   @override
   String get onboarding_presetAverageTitle => 'Solo navegar';
@@ -8337,15 +8337,15 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get onboarding_setupStepFailedUBlock =>
-      'No se pudo instalar uBlock Origin. WebLibre lo volverá a intentar en el próximo inicio.';
+      'No se pudo instalar uBlock Origin. HourBrowse lo volverá a intentar en el próximo inicio.';
 
   @override
   String get onboarding_setupStepFailedFilters =>
-      'No se pudieron activar los filtros recomendados de uBlock Origin. WebLibre lo volverá a intentar en el próximo inicio.';
+      'No se pudieron activar los filtros recomendados de uBlock Origin. HourBrowse lo volverá a intentar en el próximo inicio.';
 
   @override
   String get onboarding_setupStepFailedHardening =>
-      'No se pudieron activar algunos de los ajustes de seguridad recomendados. WebLibre lo volverá a intentar en el próximo inicio.';
+      'No se pudieron activar algunos de los ajustes de seguridad recomendados. HourBrowse lo volverá a intentar en el próximo inicio.';
 
   @override
   String get onboarding_searchStepTitle => 'Búsqueda';
@@ -8487,7 +8487,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get proxy_autostartLabel => 'Inicio automático';
 
   @override
-  String get proxy_autostartTooltip => 'Se inicia con WebLibre';
+  String get proxy_autostartTooltip => 'Se inicia con HourBrowse';
 
   @override
   String proxy_egressIpTooltip(String ip) {
@@ -8633,7 +8633,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String proxy_wireGuardTrademarkDisclaimer(String brand) {
-    return '$brand es una marca registrada de Jason A. Donenfeld; todos los derechos reservados. WebLibre no está respaldado ni patrocinado por Jason A. Donenfeld, ni afiliado a él.';
+    return '$brand es una marca registrada de Jason A. Donenfeld; todos los derechos reservados. HourBrowse no está respaldado ni patrocinado por Jason A. Donenfeld, ni afiliado a él.';
   }
 
   @override
@@ -8664,7 +8664,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get proxy_startAutomaticallySubtitle =>
-      'Conectar este perfil al iniciar WebLibre, para que las pestañas que lo usan estén listas sin preguntar';
+      'Conectar este perfil al iniciar HourBrowse, para que las pestañas que lo usan estén listas sin preguntar';
 
   @override
   String proxy_dnsOverrideExplanation(String brand) {
@@ -8890,7 +8890,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get proxy_importNoImportableProxy =>
-      'Esta configuración de sing-box no tiene ningún proxy que WebLibre pueda importar.';
+      'Esta configuración de sing-box no tiene ningún proxy que HourBrowse pueda importar.';
 
   @override
   String get proxy_importMissingType =>
@@ -8903,12 +8903,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String proxy_importDetourThroughOtherOutbound(String tag) {
-    return 'Este proxy se conecta a través de «$tag», otro outbound de su configuración. WebLibre no puede encadenar proxies, y conectarse a él directamente le mostraría tu dirección IP.';
+    return 'Este proxy se conecta a través de «$tag», otro outbound de su configuración. HourBrowse no puede encadenar proxies, y conectarse a él directamente le mostraría tu dirección IP.';
   }
 
   @override
   String proxy_importUnresolvedDetour(String tag) {
-    return 'Este proxy se conecta a través de «$tag», que está definido en otra parte de su configuración. Importa la configuración completa para que WebLibre pueda comprobar qué hace «$tag».';
+    return 'Este proxy se conecta a través de «$tag», que está definido en otra parte de su configuración. Importa la configuración completa para que HourBrowse pueda comprobar qué hace «$tag».';
   }
 
   @override
@@ -9771,11 +9771,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_mlDownloadsClearDialogContent =>
-      'Se borrarán los modelos de IA descargados y los archivos del tiempo de ejecución ONNX de este perfil. Se volverán a descargar cuando hagan falta. Reinicia WebLibre antes de volver a probar las funciones de ML.';
+      'Se borrarán los modelos de IA descargados y los archivos del tiempo de ejecución ONNX de este perfil. Se volverán a descargar cuando hagan falta. Reinicia HourBrowse antes de volver a probar las funciones de ML.';
 
   @override
   String get settings_mlDownloadsClearedMessage =>
-      'Descargas de ML borradas. Reinicia WebLibre antes de volver a intentarlo.';
+      'Descargas de ML borradas. Reinicia HourBrowse antes de volver a intentarlo.';
 
   @override
   String settings_mlDownloadsClearFailedMessage(String error) {
@@ -9926,7 +9926,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_externalLinkHandlingSubtitle =>
-      'Elige cómo se abren los enlaces externos en WebLibre';
+      'Elige cómo se abren los enlaces externos en HourBrowse';
 
   @override
   String get settings_promptOptionLabel => 'Preguntar';
@@ -10827,11 +10827,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_defaultBrowserTileSubtitleSet =>
-      'WebLibre es tu navegador predeterminado';
+      'HourBrowse es tu navegador predeterminado';
 
   @override
   String get settings_defaultBrowserTileSubtitleNotSet =>
-      'Establecer WebLibre como navegador predeterminado';
+      'Establecer HourBrowse como navegador predeterminado';
 
   @override
   String get settings_defaultBrowserButtonDefault => 'Predeterminado';
@@ -10947,7 +10947,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_appLanguageTranslationsNote =>
-      'Las traducciones son nuevas y pueden estar incompletas o ser inexactas, por eso WebLibre usa el inglés hasta que elijas otro idioma. Elige «Predeterminado del sistema» para usar el idioma de tu dispositivo.';
+      'Las traducciones son nuevas y pueden estar incompletas o ser inexactas, por eso HourBrowse usa el inglés hasta que elijas otro idioma. Elige «Predeterminado del sistema» para usar el idioma de tu dispositivo.';
 
   @override
   String get settings_refreshRateTitle => 'Frecuencia de actualización';
@@ -11050,7 +11050,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_indexDefaultBrowserSubtitle =>
-      'Establecer WebLibre como navegador predeterminado';
+      'Establecer HourBrowse como navegador predeterminado';
 
   @override
   String get settings_appearanceSectionTitle => 'Apariencia';
@@ -11068,7 +11068,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_indexAppLanguageSubtitle =>
-      'Elegir el idioma de la propia interfaz de WebLibre';
+      'Elegir el idioma de la propia interfaz de HourBrowse';
 
   @override
   String get settings_indexRefreshRateSubtitle =>
@@ -11532,18 +11532,18 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_autoDeleteBrowsingDataSubtitle =>
-      'Eliminar los datos de navegación seleccionados al salir o cada vez que se inicia WebLibre';
+      'Eliminar los datos de navegación seleccionados al salir o cada vez que se inicia HourBrowse';
 
   @override
   String get settings_autoDeleteBrowsingDataQuitOnlySubtitle =>
-      'Eliminar los datos de navegación seleccionados al salir de WebLibre';
+      'Eliminar los datos de navegación seleccionados al salir de HourBrowse';
 
   @override
   String get settings_autoDeleteOnStartTitle => 'Eliminar también al iniciar';
 
   @override
   String get settings_autoDeleteOnStartSubtitle =>
-      'Cubre las sesiones que terminaron sin «Salir», por ejemplo si deslizaste WebLibre para cerrarlo o Android lo cerró en segundo plano. Si está desactivado, sus datos se conservan hasta la próxima vez que salgas.';
+      'Cubre las sesiones que terminaron sin «Salir», por ejemplo si deslizaste HourBrowse para cerrarlo o Android lo cerró en segundo plano. Si está desactivado, sus datos se conservan hasta la próxima vez que salgas.';
 
   @override
   String get settings_confirmBeforeQuitTitle => 'Confirmar antes de salir';
@@ -11554,7 +11554,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_confirmBeforeQuitSubtitle =>
-      'Preguntar antes de que «Salir» cierre WebLibre. Mantén pulsado «Salir» para omitir la pregunta.';
+      'Preguntar antes de que «Salir» cierre HourBrowse. Mantén pulsado «Salir» para omitir la pregunta.';
 
   @override
   String get settings_trackingProtectionExceptionsSearchHint =>
@@ -11859,7 +11859,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_uBlockFilterListsTileSubtitle =>
-      'Gestiona las listas de filtros y activa los filtros recomendados por WebLibre';
+      'Gestiona las listas de filtros y activa los filtros recomendados por HourBrowse';
 
   @override
   String get settings_fissionEnabledTitle => 'Fission (aislamiento de sitios)';
@@ -11921,7 +11921,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_blockAppsOpeningBrowserSubtitle =>
-      'Preguntar antes de abrir enlaces que otras aplicaciones envían a WebLibre.';
+      'Preguntar antes de abrir enlaces que otras aplicaciones envían a HourBrowse.';
 
   @override
   String get settings_managedAppsSectionHeader => 'Aplicaciones gestionadas';
@@ -12054,7 +12054,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_transferExportFolderRefused =>
-      'WebLibre ya no puede guardar en la carpeta de exportación. Vuelve a elegirla e inténtalo de nuevo: elegir la misma carpeta renueva el acceso.';
+      'HourBrowse ya no puede guardar en la carpeta de exportación. Vuelve a elegirla e inténtalo de nuevo: elegir la misma carpeta renueva el acceso.';
 
   @override
   String get settings_transferExportFolderFull =>
@@ -12084,7 +12084,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_transferImportNothingApplicable =>
-      'Esta exportación no contiene nada que esta versión de WebLibre pueda aplicar.';
+      'Esta exportación no contiene nada que esta versión de HourBrowse pueda aplicar.';
 
   @override
   String get settings_transferImportedSuccess => 'Ajustes importados';
@@ -12133,7 +12133,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_importErrorNotSettingsExport =>
-      'No es una exportación de ajustes de WebLibre.';
+      'No es una exportación de ajustes de HourBrowse.';
 
   @override
   String get settings_importErrorMissingFormatVersion =>
@@ -12141,7 +12141,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String settings_importErrorNewerFormatVersion(int version, int supported) {
-    return 'Esta exportación la escribió una versión más reciente de WebLibre (formato $version; esta versión lee hasta el $supported). Actualiza la aplicación y vuelve a intentarlo.';
+    return 'Esta exportación la escribió una versión más reciente de HourBrowse (formato $version; esta versión lee hasta el $supported). Actualiza la aplicación y vuelve a intentarlo.';
   }
 
   @override
@@ -12160,12 +12160,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String settings_importErrorUnreadablePrefsLine(String section, String line) {
-    return 'La sección «$section» tiene una línea que WebLibre no puede leer: «$line». Importarla restablecería las preferencias en lugar de restaurarlas.';
+    return 'La sección «$section» tiene una línea que HourBrowse no puede leer: «$line». Importarla restablecería las preferencias en lugar de restaurarlas.';
   }
 
   @override
   String settings_importErrorNotPrefsSnapshot(String section) {
-    return 'La sección «$section» no es una instantánea de preferencias de WebLibre.';
+    return 'La sección «$section» no es una instantánea de preferencias de HourBrowse.';
   }
 
   @override
@@ -12175,7 +12175,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String settings_importErrorUnreadablePref(String section, String pref) {
-    return 'La sección «$section» contiene una preferencia que WebLibre no pudo volver a leer: «$pref».';
+    return 'La sección «$section» contiene una preferencia que HourBrowse no pudo volver a leer: «$pref».';
   }
 
   @override
@@ -12184,7 +12184,7 @@ class AppLocalizationsEs extends AppLocalizations {
     int version,
     int supported,
   ) {
-    return 'La sección «$section» la escribió una versión más reciente de WebLibre (esquema $version; esta versión lee hasta el $supported). Actualiza la aplicación y vuelve a intentarlo.';
+    return 'La sección «$section» la escribió una versión más reciente de HourBrowse (esquema $version; esta versión lee hasta el $supported). Actualiza la aplicación y vuelve a intentarlo.';
   }
 
   @override
@@ -12687,7 +12687,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_ublockApplyHardeningsDialogMessage =>
-      'Esto activa listas de filtros adicionales elegidas por WebLibre y añade una lista que quita las partes de rastreo de los enlaces.';
+      'Esto activa listas de filtros adicionales elegidas por HourBrowse y añade una lista que quita las partes de rastreo de los enlaces.';
 
   @override
   String get settings_ublockInfoBannerMessage =>
@@ -12715,11 +12715,11 @@ class AppLocalizationsEs extends AppLocalizations {
       'Activar una selección de listas de filtros adicionales.';
 
   @override
-  String get settings_ublockManageTitle => 'Gestionar con WebLibre';
+  String get settings_ublockManageTitle => 'Gestionar con HourBrowse';
 
   @override
   String get settings_ublockManageSubtitle =>
-      'WebLibre controla las listas de filtros activadas de uBlock Origin en el siguiente inicio del navegador.';
+      'HourBrowse controla las listas de filtros activadas de uBlock Origin en el siguiente inicio del navegador.';
 
   @override
   String get settings_ublockManageHint =>
@@ -12747,7 +12747,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_ublockExternalListsHint =>
-      'Las URL sin procesar se envían a uBlock Origin como listas externas. Las descripciones solo se muestran aquí, en WebLibre.';
+      'Las URL sin procesar se envían a uBlock Origin como listas externas. Las descripciones solo se muestran aquí, en HourBrowse.';
 
   @override
   String get settings_ublockNoExternalLists =>
@@ -12935,7 +12935,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Instalar y gestionar orígenes de extensiones';
 
   @override
-  String get settings_categoryAccountTitle => 'Cuenta de WebLibre';
+  String get settings_categoryAccountTitle => 'Cuenta de HourBrowse';
 
   @override
   String get settings_categoryAccountKeywords => 'cuenta, suscripción';
@@ -13057,7 +13057,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_indexAppOpeningProtectionSubtitle =>
-      'Controlar qué aplicaciones pueden abrir WebLibre directamente';
+      'Controlar qué aplicaciones pueden abrir HourBrowse directamente';
 
   @override
   String get settings_privacySectionDataManagementTitle => 'Gestión de datos';
@@ -13548,7 +13548,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Mostrar los iconos de los sitios web en lugar de miniaturas de página en la vista de lista de pestañas';
 
   @override
-  String get settings_previewPageTitle => 'Vista previa de WebLibre';
+  String get settings_previewPageTitle => 'Vista previa de HourBrowse';
 
   @override
   String get settings_previewTabNews => 'Noticias';
@@ -13686,9 +13686,9 @@ class AppLocalizationsEs extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          'Esta versión de WebLibre no puede leer $count secciones de este archivo ($sections) y se omitirán.',
+          'Esta versión de HourBrowse no puede leer $count secciones de este archivo ($sections) y se omitirán.',
       one:
-          'Esta versión de WebLibre no puede leer 1 sección de este archivo ($sections) y se omitirá.',
+          'Esta versión de HourBrowse no puede leer 1 sección de este archivo ($sections) y se omitirá.',
     );
     return '$_temp0';
   }
@@ -13892,7 +13892,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_categoryFeatureControlSubtitle =>
-      'Elige qué funciones muestra WebLibre';
+      'Elige qué funciones muestra HourBrowse';
 
   @override
   String get settings_categoryFeatureControlKeywords =>
@@ -13900,7 +13900,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_featureControlIntro =>
-      'Oculta las funciones que no usas para que WebLibre sea más sencillo. Mientras una función está oculta, sus ajustes usan los valores predeterminados. Tus cambios se conservan y vuelven a aplicarse cuando la muestres. Las conexiones y todo lo que creaste siguen funcionando.';
+      'Oculta las funciones que no usas para que HourBrowse sea más sencillo. Mientras una función está oculta, sus ajustes usan los valores predeterminados. Tus cambios se conservan y vuelven a aplicarse cuando la muestres. Las conexiones y todo lo que creaste siguen funcionando.';
 
   @override
   String get settings_featureControlHiddenInUse =>
@@ -13959,7 +13959,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get settings_autoSleepTabsSubtitle =>
-      'Mientras WebLibre está abierto, descarga de la memoria las pestañas que no has mirado durante un tiempo. Toca Reactivar en una pestaña en suspensión para cargarla de nuevo.';
+      'Mientras HourBrowse está abierto, descarga de la memoria las pestañas que no has mirado durante un tiempo. Toca Reactivar en una pestaña en suspensión para cargarla de nuevo.';
 
   @override
   String get settings_autoSleepTabsKeywords =>
@@ -14486,12 +14486,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String tor_startAutomaticallySectionSubtitle(String brand) {
-    return 'Conectar el servicio de $brand al iniciar WebLibre';
+    return 'Conectar el servicio de $brand al iniciar HourBrowse';
   }
 
   @override
   String tor_startAutomaticallySubtitle(String brand) {
-    return 'Conectar el servicio de $brand al iniciar WebLibre, para que las pestañas que lo usan estén listas sin preguntar';
+    return 'Conectar el servicio de $brand al iniciar HourBrowse, para que las pestañas que lo usan estén listas sin preguntar';
   }
 
   @override
@@ -14602,7 +14602,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String tor_trademarkDisclaimer(String brand) {
-    return '$brand es una marca registrada de The Tor Project; todos los derechos reservados. WebLibre no está respaldado ni patrocinado por el Tor Project, ni afiliado a él.';
+    return '$brand es una marca registrada de The Tor Project; todos los derechos reservados. HourBrowse no está respaldado ni patrocinado por el Tor Project, ni afiliado a él.';
   }
 
   @override
@@ -14653,7 +14653,8 @@ class AppLocalizationsEs extends AppLocalizations {
       'Reiniciando para hacer la copia de seguridad';
 
   @override
-  String get user_backupRestartsTitle => 'WebLibre se reinicia para hacer esto';
+  String get user_backupRestartsTitle =>
+      'HourBrowse se reinicia para hacer esto';
 
   @override
   String user_backupRestartsSubtitle(String restartClosesCurrentProfile) {
@@ -14666,7 +14667,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get user_setPasswordNextSubtitle =>
-      'Tras reiniciarse, WebLibre pide la contraseña del archivo de copia de seguridad.';
+      'Tras reiniciarse, HourBrowse pide la contraseña del archivo de copia de seguridad.';
 
   @override
   String get user_verifyBackupIntegrityTitle =>
@@ -14681,12 +14682,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String user_tempDataSkippedSubtitle(String shortcutsNeedPinningAgain) {
-    return 'No se guardan los archivos de caché ni otros datos que WebLibre puede regenerar. $shortcutsNeedPinningAgain';
+    return 'No se guardan los archivos de caché ni otros datos que HourBrowse puede regenerar. $shortcutsNeedPinningAgain';
   }
 
   @override
   String get user_accountDataIncludedTitle =>
-      'Se incluyen los datos de la cuenta de WebLibre';
+      'Se incluyen los datos de la cuenta de HourBrowse';
 
   @override
   String user_accountDataIncludedSubtitle(String profileSecretDataDescription) {
@@ -14695,7 +14696,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get user_closingToTakeBackup =>
-      'Cerrando WebLibre para hacer la copia de seguridad…';
+      'Cerrando HourBrowse para hacer la copia de seguridad…';
 
   @override
   String get user_actionBackup => 'Hacer copia';
@@ -14737,7 +14738,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get user_backupFolderRefusedContent =>
-      'WebLibre ya no puede crear archivos en esta carpeta, aunque siga existiendo. Vuelve a elegirla: elegir la misma carpeta renueva el acceso. Si eso no funciona, elige una carpeta nueva, por ejemplo una dentro de Documentos.';
+      'HourBrowse ya no puede crear archivos en esta carpeta, aunque siga existiendo. Vuelve a elegirla: elegir la misma carpeta renueva el acceso. Si eso no funciona, elige una carpeta nueva, por ejemplo una dentro de Documentos.';
 
   @override
   String user_backupFolderStillRefused(String folderName) {
@@ -14818,7 +14819,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get user_lockMethodNoneSubtitle =>
-      'Cualquiera que use WebLibre en este dispositivo puede abrir este perfil';
+      'Cualquiera que use HourBrowse en este dispositivo puede abrir este perfil';
 
   @override
   String get user_lockMethodDeviceTitle => 'Bloqueo del dispositivo';
@@ -14843,7 +14844,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get user_profilePasswordUnrecoverableSubtitle =>
-      'Sin ella no podrás abrir este perfil, hacer copias de seguridad ni eliminarlo. La contraseña bloquea WebLibre; no cifra los datos del perfil.';
+      'Sin ella no podrás abrir este perfil, hacer copias de seguridad ni eliminarlo. La contraseña bloquea HourBrowse; no cifra los datos del perfil.';
 
   @override
   String get user_setProfilePasswordTitle => 'Establecer contraseña del perfil';
@@ -14867,7 +14868,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get user_profilePasswordInterrupted =>
-      'Saliste de WebLibre durante la comprobación. Vuelve a introducir la contraseña.';
+      'Saliste de HourBrowse durante la comprobación. Vuelve a introducir la contraseña.';
 
   @override
   String get user_profilePasswordSaveFailed =>
@@ -14942,7 +14943,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get user_lockInBackgroundSubtitle =>
-      'En cuanto WebLibre deja de estar en pantalla';
+      'En cuanto HourBrowse deja de estar en pantalla';
 
   @override
   String get user_lockAfterTimeoutTitle => 'Bloquear tras un tiempo';
@@ -14956,7 +14957,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get user_lockOnStartupSubtitle =>
-      'Desbloquear una vez al iniciar y mantenerlo desbloqueado hasta que WebLibre se cierre por completo';
+      'Desbloquear una vez al iniciar y mantenerlo desbloqueado hasta que HourBrowse se cierre por completo';
 
   @override
   String get user_timeoutFieldTitle => 'Tiempo de espera';
@@ -15029,7 +15030,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get user_newProfileNoSignInTitle =>
-      'Un perfil nuevo empieza sin sesión iniciada en WebLibre';
+      'Un perfil nuevo empieza sin sesión iniciada en HourBrowse';
 
   @override
   String get user_newProfileNoSignInSubtitle =>
@@ -15100,7 +15101,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get user_accountDataRestoredTitle =>
-      'Se restauran los datos de la cuenta de WebLibre';
+      'Se restauran los datos de la cuenta de HourBrowse';
 
   @override
   String user_accountDataRestoredSubtitle(
@@ -15141,7 +15142,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get user_closingToRestoreProgress =>
-      'Cerrando WebLibre para restaurar…';
+      'Cerrando HourBrowse para restaurar…';
 
   @override
   String get user_actionRestore => 'Restaurar';
@@ -15153,7 +15154,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String user_switchClosesReopensAs(String profileName) {
-    return 'WebLibre se cierra y se vuelve a abrir como «$profileName».';
+    return 'HourBrowse se cierra y se vuelve a abrir como «$profileName».';
   }
 
   @override
@@ -15216,7 +15217,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get user_quitBrowserDontAskAgainSavesQuitAndStart =>
-      'Los datos marcados arriba se eliminarán cada vez que salgas y cada vez que se inicie WebLibre. Puedes cambiar ambas cosas en Ajustes.';
+      'Los datos marcados arriba se eliminarán cada vez que salgas y cada vez que se inicie HourBrowse. Puedes cambiar ambas cosas en Ajustes.';
 
   @override
   String get user_quitBrowserDeleteDataTitle => 'Eliminar datos de navegación';
@@ -16143,14 +16144,14 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get startup_haltMaintenanceBody =>
-      'Una copia de seguridad, restauración o eliminación de una ejecución anterior no terminó. WebLibre debe terminarla antes de poder abrir ningún perfil.';
+      'Una copia de seguridad, restauración o eliminación de una ejecución anterior no terminó. HourBrowse debe terminarla antes de poder abrir ningún perfil.';
 
   @override
   String get startup_haltUnavailableTitle => 'El inicio no está listo';
 
   @override
   String startup_haltUnavailableBody(String reopenToContinue) {
-    return 'WebLibre tiene que reiniciarse antes de poder elegir un perfil. $reopenToContinue';
+    return 'HourBrowse tiene que reiniciarse antes de poder elegir un perfil. $reopenToContinue';
   }
 
   @override
@@ -16158,14 +16159,14 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get startup_haltProfileAccessBusyBody =>
-      'Otra tarea de WebLibre todavía está usando este perfil. Vuelve a intentarlo en un momento.';
+      'Otra tarea de HourBrowse todavía está usando este perfil. Vuelve a intentarlo en un momento.';
 
   @override
   String get startup_haltNoProfileTitle => 'No hay ningún perfil utilizable';
 
   @override
   String get startup_haltNoProfileBody =>
-      'WebLibre no pudo leer un perfil existente ni crear uno nuevo. Puede que el almacenamiento esté lleno o no esté disponible.';
+      'HourBrowse no pudo leer un perfil existente ni crear uno nuevo. Puede que el almacenamiento esté lleno o no esté disponible.';
 
   @override
   String get startup_haltArbitrationFailedTitle =>
@@ -16173,7 +16174,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String startup_haltArbitrationFailedBody(String reopenToContinue) {
-    return 'WebLibre no intentará adivinar qué perfil usar. $reopenToContinue';
+    return 'HourBrowse no intentará adivinar qué perfil usar. $reopenToContinue';
   }
 
   @override
@@ -16183,7 +16184,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get startup_tryingAgain => 'Reintentando…';
 
   @override
-  String get startup_closeWebLibre => 'Cerrar WebLibre';
+  String get startup_closeWebLibre => 'Cerrar HourBrowse';
 
   @override
   String get startup_technicalDetails => 'Detalles técnicos';
@@ -16197,7 +16198,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get startup_maintenanceNotRunnableUnsupported =>
-      'Esta tarea la creó una versión más reciente de WebLibre y no se puede ejecutar aquí.';
+      'Esta tarea la creó una versión más reciente de HourBrowse y no se puede ejecutar aquí.';
 
   @override
   String get startup_maintenanceNotRunnableNoDestination =>
@@ -16209,11 +16210,11 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get startup_maintenanceNotRunnableRestoreHere =>
-      'WebLibre no puede restaurar desde esta pantalla de inicio.';
+      'HourBrowse no puede restaurar desde esta pantalla de inicio.';
 
   @override
   String get startup_maintenanceNotRunnableDeleteHere =>
-      'WebLibre no puede eliminar un perfil desde esta pantalla de inicio.';
+      'HourBrowse no puede eliminar un perfil desde esta pantalla de inicio.';
 
   @override
   String get startup_maintenanceRecoveredRestore =>
@@ -16239,7 +16240,7 @@ class AppLocalizationsEs extends AppLocalizations {
     String nothingChanged,
     String reopenToContinue,
   ) {
-    return 'WebLibre ya no puede trabajar de forma segura en este perfil. $nothingChanged $reopenToContinue';
+    return 'HourBrowse ya no puede trabajar de forma segura en este perfil. $nothingChanged $reopenToContinue';
   }
 
   @override
@@ -16253,7 +16254,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get startup_maintenanceEvidenceDiscardedKept =>
-      'Se descartó el registro interrumpido. WebLibre no pudo saber a qué perfil pertenecían los datos guardados, así que los conservó en el dispositivo en lugar de eliminarlos.';
+      'Se descartó el registro interrumpido. HourBrowse no pudo saber a qué perfil pertenecían los datos guardados, así que los conservó en el dispositivo en lugar de eliminarlos.';
 
   @override
   String startup_maintenanceWrongPassword(String nothingChanged) {
@@ -16272,7 +16273,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String startup_maintenanceUnsupportedArchiveVersion(String nothingChanged) {
-    return 'Este archivo de copia de seguridad lo creó una versión más reciente de WebLibre y no se puede leer aquí. $nothingChanged';
+    return 'Este archivo de copia de seguridad lo creó una versión más reciente de HourBrowse y no se puede leer aquí. $nothingChanged';
   }
 
   @override
@@ -16304,7 +16305,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String startup_maintenanceBackupFolderFull(String nothingChanged) {
-    return 'No queda espacio en el almacenamiento donde está la carpeta de copias de seguridad. Libera espacio ahí e inténtalo de nuevo, o abre WebLibre e inicia una nueva copia de seguridad en otra carpeta. $nothingChanged';
+    return 'No queda espacio en el almacenamiento donde está la carpeta de copias de seguridad. Libera espacio ahí e inténtalo de nuevo, o abre HourBrowse e inicia una nueva copia de seguridad en otra carpeta. $nothingChanged';
   }
 
   @override
@@ -16313,22 +16314,22 @@ class AppLocalizationsEs extends AppLocalizations {
     String free,
     String nothingChanged,
   ) {
-    return 'La copia de seguridad necesita unos $required, pero solo quedan $free libres en el almacenamiento donde está la carpeta de copias de seguridad. Libera espacio ahí e inténtalo de nuevo, o abre WebLibre e inicia una nueva copia de seguridad en otra carpeta. $nothingChanged';
+    return 'La copia de seguridad necesita unos $required, pero solo quedan $free libres en el almacenamiento donde está la carpeta de copias de seguridad. Libera espacio ahí e inténtalo de nuevo, o abre HourBrowse e inicia una nueva copia de seguridad en otra carpeta. $nothingChanged';
   }
 
   @override
   String startup_maintenanceBackupFolderUnresponsive(String nothingChanged) {
-    return 'El almacenamiento de la carpeta de copias de seguridad no respondió. Comprueba que esté disponible (conectado o, si es una carpeta en la nube, en línea) e inténtalo de nuevo, o abre WebLibre e inicia una nueva copia de seguridad en otra carpeta. $nothingChanged';
+    return 'El almacenamiento de la carpeta de copias de seguridad no respondió. Comprueba que esté disponible (conectado o, si es una carpeta en la nube, en línea) e inténtalo de nuevo, o abre HourBrowse e inicia una nueva copia de seguridad en otra carpeta. $nothingChanged';
   }
 
   @override
   String startup_maintenanceBackupIncomplete(String nothingChanged) {
-    return 'La carpeta de copias de seguridad no recibió la copia completa, así que no se conservó. Inténtalo de nuevo. Si vuelve a ocurrir, abre WebLibre e inicia una nueva copia de seguridad en otra carpeta. $nothingChanged';
+    return 'La carpeta de copias de seguridad no recibió la copia completa, así que no se conservó. Inténtalo de nuevo. Si vuelve a ocurrir, abre HourBrowse e inicia una nueva copia de seguridad en otra carpeta. $nothingChanged';
   }
 
   @override
   String startup_maintenanceBackupWriteFailed(String nothingChanged) {
-    return 'No se pudo escribir la copia de seguridad en la carpeta. La carpeta sigue elegida. Inténtalo de nuevo y, si sigue fallando, abre WebLibre e inicia una nueva copia de seguridad en otra carpeta. $nothingChanged';
+    return 'No se pudo escribir la copia de seguridad en la carpeta. La carpeta sigue elegida. Inténtalo de nuevo y, si sigue fallando, abre HourBrowse e inicia una nueva copia de seguridad en otra carpeta. $nothingChanged';
   }
 
   @override
@@ -16336,12 +16337,12 @@ class AppLocalizationsEs extends AppLocalizations {
     String detail,
     String nothingChanged,
   ) {
-    return 'No se pudo escribir la copia de seguridad en la carpeta ($detail). La carpeta sigue elegida. Inténtalo de nuevo y, si sigue fallando, abre WebLibre e inicia una nueva copia de seguridad en otra carpeta. $nothingChanged';
+    return 'No se pudo escribir la copia de seguridad en la carpeta ($detail). La carpeta sigue elegida. Inténtalo de nuevo y, si sigue fallando, abre HourBrowse e inicia una nueva copia de seguridad en otra carpeta. $nothingChanged';
   }
 
   @override
   String startup_maintenanceBackupArchiveUnreadable(String nothingChanged) {
-    return 'No se pudo leer la copia de seguridad terminada desde el almacenamiento propio de WebLibre para copiarla a la carpeta. Inténtalo de nuevo. $nothingChanged';
+    return 'No se pudo leer la copia de seguridad terminada desde el almacenamiento propio de HourBrowse para copiarla a la carpeta. Inténtalo de nuevo. $nothingChanged';
   }
 
   @override
@@ -16381,14 +16382,14 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get startup_maintenanceMustFinish =>
-      'Esta tarea debe terminar antes de poder abrir ningún perfil. WebLibre mantiene el perfil cerrado mientras trabaja.';
+      'Esta tarea debe terminar antes de poder abrir ningún perfil. HourBrowse mantiene el perfil cerrado mientras trabaja.';
 
   @override
   String get startup_maintenanceNothingLeft => 'No queda nada por terminar.';
 
   @override
   String get startup_maintenanceCannotReadRecord =>
-      'WebLibre encontró trabajo de perfil interrumpido, pero no puede leer su registro.';
+      'HourBrowse encontró trabajo de perfil interrumpido, pero no puede leer su registro.';
 
   @override
   String get startup_maintenancePasswordLabel =>
@@ -16427,14 +16428,14 @@ class AppLocalizationsEs extends AppLocalizations {
       'Descartar el registro y continuar';
 
   @override
-  String get startup_maintenanceOpenWebLibreRetry => 'Abrir WebLibre';
+  String get startup_maintenanceOpenWebLibreRetry => 'Abrir HourBrowse';
 
   @override
-  String get startup_maintenanceOpenWebLibre => 'Abrir WebLibre';
+  String get startup_maintenanceOpenWebLibre => 'Abrir HourBrowse';
 
   @override
   String get startup_maintenanceTakesSeveralMinutes =>
-      'Esto puede tardar varios minutos. Mantén WebLibre abierto.';
+      'Esto puede tardar varios minutos. Mantén HourBrowse abierto.';
 
   @override
   String get startup_maintenanceThenAfterThisOne => 'Después de esta';
@@ -16452,7 +16453,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get startup_maintenanceInterruptedUnreadable =>
-      'Esto se interrumpió después de empezar y WebLibre no puede leer lo que estaba haciendo. No se puede volver a ejecutar hasta que se resuelva ese registro.';
+      'Esto se interrumpió después de empezar y HourBrowse no puede leer lo que estaba haciendo. No se puede volver a ejecutar hasta que se resuelva ese registro.';
 
   @override
   String get startup_maintenanceDiscardDialogTitle =>
@@ -16460,7 +16461,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get startup_maintenanceDiscardDialogContent =>
-      'WebLibre no puede leer qué estaba haciendo una copia de seguridad, restauración o eliminación cuando se detuvo. Descartar el registro permite volver a abrir el navegador, pero puede que después haya que revisar un perfil que se estaba reemplazando.\n\nSi falta el perfil, WebLibre restaura los datos que guardó antes de reemplazarlo. Si el perfil existe, WebLibre elimina esos datos guardados. Si WebLibre no puede saber a qué perfil pertenecen los datos guardados, los conserva en lugar de eliminarlos.';
+      'HourBrowse no puede leer qué estaba haciendo una copia de seguridad, restauración o eliminación cuando se detuvo. Descartar el registro permite volver a abrir el navegador, pero puede que después haya que revisar un perfil que se estaba reemplazando.\n\nSi falta el perfil, HourBrowse restaura los datos que guardó antes de reemplazarlo. Si el perfil existe, HourBrowse elimina esos datos guardados. Si HourBrowse no puede saber a qué perfil pertenecen los datos guardados, los conserva en lugar de eliminarlos.';
 
   @override
   String get startup_maintenanceDiscardIt => 'Descartarlo';
@@ -16590,7 +16591,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get startup_maintenanceRestoreCloneConsequence =>
-      'Esta restauración la creó una versión más reciente de WebLibre y no se puede ejecutar aquí.';
+      'Esta restauración la creó una versión más reciente de HourBrowse y no se puede ejecutar aquí.';
 
   @override
   String startup_maintenanceRestoreCloneActivity(String profileName) {
@@ -16618,7 +16619,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get startup_maintenanceUnknownConsequence =>
-      'Esta tarea la creó una versión más reciente de WebLibre y no se puede ejecutar.';
+      'Esta tarea la creó una versión más reciente de HourBrowse y no se puede ejecutar.';
 
   @override
   String get startup_maintenanceUnknownActivity => 'Trabajando…';

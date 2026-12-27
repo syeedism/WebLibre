@@ -63,13 +63,24 @@ class AppColors extends ThemeExtension<AppColors> {
   final Color auraTint;
   final Color brandLink;
 
-  /// Brand colors derived from the logo (constant across themes).
-  static const brandPurple = Color(0xFF9C83F8);
-  static const brandYellow = Color(0xFFFBDC6B);
-  static const brandGrey = Color(0xFFA7A7A7);
+  /// Brand colors taken from the HourBrowse logo (constant across themes).
+  /// The field names are kept from the old logo so existing call sites keep
+  /// working: brandPurple is now the logo's red block, brandYellow its yellow
+  /// hourglass block and brandGrey its orange block.
+  static const brandPurple = Color(0xFFC73331);
+  static const brandYellow = Color(0xFFECC335);
+  static const brandGrey = Color(0xFFD95A17);
+
+  /// The logo's three blocks under their own names, for new code.
+  static const brandRed = brandPurple;
+  static const brandGold = brandYellow;
+  static const brandOrange = brandGrey;
+
+  /// The near-black the logo sits on.
+  static const brandBackground = Color(0xFF141414);
 
   static const light = AppColors._(
-    seedColor: Color(0xFF167C80),
+    seedColor: Color(0xFFECC335),
     privateTabPurple: Color(0xFF8000D7),
     privateTabBackground: Color(0xFFF3E5F5),
     privateTabForeground: Color(0xFF4A0072),
@@ -83,16 +94,16 @@ class AppColors extends ThemeExtension<AppColors> {
     torBackgroundGrey: Color(0xFFECEFF1),
     warningAmber: Color(0xFFFFA000),
     // Aura: brand colors lightened toward white
-    auraPurple: Color(0xFFE0D6FC),
+    auraPurple: Color(0xFFF8D9D6),
     auraGold: Color(0xFFFDF1D6),
     auraShadow: Color(0xFFEDEDF0),
     auraShadowHighlight: Color(0xFFE2E2E7),
     auraTint: Color(0xFFFFFFFF),
-    brandLink: Color(0xFF7A5AF0),
+    brandLink: Color(0xFFB8461A),
   );
 
   static const dark = AppColors._(
-    seedColor: Color(0xFF167C80),
+    seedColor: Color(0xFFECC335),
     privateTabPurple: Color(0xFF8000D7),
     privateTabBackground: Color(0xFF25003E),
     privateTabForeground: Color(0xFFFFFFFF),
@@ -106,12 +117,12 @@ class AppColors extends ThemeExtension<AppColors> {
     torBackgroundGrey: Color(0xFF333A41),
     warningAmber: Color(0xFFFFA000),
     // Aura: brand colors darkened toward black
-    auraPurple: Color(0xFF2C2543),
-    auraGold: Color(0xFF3C3827),
+    auraPurple: Color(0xFF3A1A18),
+    auraGold: Color(0xFF3C3220),
     auraShadow: Color(0xFF222224),
     auraShadowHighlight: Color(0xFF2D2D31),
     auraTint: Color(0xFF000000),
-    brandLink: Color(0xFFFBDC6B),
+    brandLink: Color(0xFFECC335),
   );
 
   /// Pure-black ("OLED") variant of [dark]. Identical to [dark] except the
@@ -121,7 +132,7 @@ class AppColors extends ThemeExtension<AppColors> {
   /// heavily blurred, so the faint tints below still render as a subtle brand
   /// glow on black rather than flat dead black.
   static const darkOled = AppColors._(
-    seedColor: Color(0xFF167C80),
+    seedColor: Color(0xFFECC335),
     privateTabPurple: Color(0xFF8000D7),
     privateTabBackground: Color(0xFF25003E),
     privateTabForeground: Color(0xFFFFFFFF),
@@ -135,12 +146,12 @@ class AppColors extends ThemeExtension<AppColors> {
     torBackgroundGrey: Color(0xFF333A41),
     warningAmber: Color(0xFFFFA000),
     // Aura: collapsed toward black, keeping only a whisper of brand tint.
-    auraPurple: Color(0xFF0E0A1A),
+    auraPurple: Color(0xFF1A0908),
     auraGold: Color(0xFF17130A),
     auraShadow: Color(0xFF050505),
     auraShadowHighlight: Color(0xFF0C0C0E),
     auraTint: Color(0xFF000000),
-    brandLink: Color(0xFFFBDC6B),
+    brandLink: Color(0xFFECC335),
   );
 
   @override

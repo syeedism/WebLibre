@@ -23,7 +23,6 @@ import 'dart:developer';
 
 import 'package:background_fetch/background_fetch.dart';
 import 'package:country_codes/country_codes.dart';
-import 'package:dynamic_color/dynamic_color.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
@@ -42,17 +41,17 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 // than in the main barrel; see [_activateService].
 import 'package:hooks_riverpod/misc.dart' show ProviderListenable;
 import 'package:logger/logger.dart';
-import 'package:material_color_utilities/material_color_utilities.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:nullability/nullability.dart';
 import 'package:simple_intent_receiver/simple_intent_receiver.dart' as sir;
 import 'package:weblibre/core/design/app_colors.dart';
+import 'package:weblibre/core/design/brand_theme.dart';
 import 'package:weblibre/core/design/window_size_class.dart';
 import 'package:weblibre/core/error_observer.dart';
 import 'package:weblibre/core/filesystem.dart';
 import 'package:weblibre/core/logger.dart';
+import 'package:weblibre/core/performance/low_memory_tuning.dart';
 import 'package:weblibre/core/providers/app_state.dart';
-import 'package:weblibre/core/providers/defaults.dart';
 import 'package:weblibre/core/providers/router.dart';
 import 'package:weblibre/core/rust_lib.dart';
 import 'package:weblibre/core/secure_storage/secure_storage_migration.dart';
@@ -111,30 +110,6 @@ import 'package:weblibre/presentation/main_app.dart';
 import 'package:weblibre/presentation/startup_phase_host.dart';
 import 'package:weblibre/presentation/widgets/navigation_bar_protection.dart';
 
-ColorScheme _fixSurfaceContainerColors(
-  ColorScheme scheme,
-  TonalPalette neutralPalette,
-  Brightness brightness,
-) {
-  if (brightness == Brightness.light) {
-    return scheme.copyWith(
-      surfaceContainerLowest: Color(neutralPalette.get(100)),
-      surfaceContainerLow: Color(neutralPalette.get(96)),
-      surfaceContainer: Color(neutralPalette.get(94)),
-      surfaceContainerHigh: Color(neutralPalette.get(92)),
-      surfaceContainerHighest: Color(neutralPalette.get(90)),
-    );
-  } else {
-    return scheme.copyWith(
-      surfaceContainerLowest: Color(neutralPalette.get(4)),
-      surfaceContainerLow: Color(neutralPalette.get(10)),
-      surfaceContainer: Color(neutralPalette.get(12)),
-      surfaceContainerHigh: Color(neutralPalette.get(17)),
-      surfaceContainerHighest: Color(neutralPalette.get(22)),
-    );
-  }
-}
-
 /// Rewrites a dark [ColorScheme] to use pure-black ("OLED"/high-contrast)
 /// surfaces.
 ///
@@ -155,14 +130,6 @@ ColorScheme _applyPureBlackSurfaces(ColorScheme scheme) {
     surfaceContainerHigh: const Color(0xFF242424),
     surfaceContainerHighest: const Color(0xFF2E2E2E),
   );
-}
-
-bool _hasBrokenSurfaceContainerColors(ColorScheme scheme) {
-  return scheme.surfaceContainerLowest == scheme.surface &&
-      scheme.surfaceContainerLow == scheme.surface &&
-      scheme.surfaceContainer == scheme.surface &&
-      scheme.surfaceContainerHigh == scheme.surface &&
-      scheme.surfaceContainerHighest == scheme.surface;
 }
 
 class _NoAnimationPageTransitionsBuilder extends PageTransitionsBuilder {
@@ -896,55 +863,13 @@ class _MainWidget extends HookConsumerWidget {
       }
     });
 
-    final corePaletteSnapshot = useFuture(
-      useMemoized(() => DynamicColorPlugin.getCorePalette()),
-    );
-
-    return DynamicColorBuilder(
-      builder: (lightDynamic, darkDynamic) {
-        ColorScheme lightColorScheme;
-        ColorScheme darkColorScheme;
-
-        if (lightDynamic != null && darkDynamic != null) {
-          final corePalette = corePaletteSnapshot.data;
-
-          // On Android S+ devices, use the provided dynamic color scheme.
-          // (Recommended) Harmonize the dynamic color scheme' built-in semantic colors.
-          final harmonizedLight = lightDynamic.harmonized();
-          final harmonizedDark = darkDynamic.harmonized();
-
-          // Workaround for https://github.com/material-foundation/flutter-packages/issues/649
-          // dynamic_color package returns broken surfaceContainer* colors.
-          // Fix them using the neutral tonal palette from CorePalette.
-          if (corePalette != null) {
-            lightColorScheme = _hasBrokenSurfaceContainerColors(harmonizedLight)
-                ? _fixSurfaceContainerColors(
-                    harmonizedLight,
-                    corePalette.neutral,
-                    Brightness.light,
-                  )
-                : harmonizedLight;
-            darkColorScheme = _hasBrokenSurfaceContainerColors(harmonizedDark)
-                ? _fixSurfaceContainerColors(
-                    harmonizedDark,
-                    corePalette.neutral,
-                    Brightness.dark,
-                  )
-                : harmonizedDark;
-          } else {
-            lightColorScheme = harmonizedLight;
-            darkColorScheme = harmonizedDark;
-          }
-        } else {
-          // Otherwise, use fallback schemes.
-          lightColorScheme = ColorScheme.fromSeed(
-            seedColor: ref.read(lightSeedColorFallbackProvider),
-          );
-          darkColorScheme = ColorScheme.fromSeed(
-            seedColor: ref.read(darkSeedColorFallbackProvider),
-            brightness: Brightness.dark,
-          );
-        }
+    // HourBrowse brand colours (from the logo) on every phone. The
+    // wallpaper-based palette used to be read here, which also cost a
+    // platform-channel round trip before the first themed frame.
+    return Builder(
+      builder: (_) {
+        const lightColorScheme = BrandTheme.light;
+        var darkColorScheme = BrandTheme.dark;
 
         if (pureBlack) {
           darkColorScheme = _applyPureBlackSurfaces(darkColorScheme);
@@ -1031,6 +956,9 @@ void main() async {
   // Started, not awaited: nothing before the first frame uses it. See
   // `ensureRustLibInitialized`.
   unawaited(ensureRustLibInitialized());
+
+  // Smaller image cache on phones with 4 GB of RAM or less.
+  unawaited(applyLowMemoryTuning());
 
   if (kDebugMode) {
     final serviceProtocolInfo = await Service.getInfo();

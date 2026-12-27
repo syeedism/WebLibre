@@ -21,7 +21,7 @@
 
   "rememberedPrompt_keepExternalTabLabel": "Leaving a tab opened by another app",
   "@rememberedPrompt_keepExternalTabLabel": {
-    "description": "Settings row title. Back on a tab another app opened, once the tab has no earlier page, leaves WebLibre; this sets whether that asks, keeps the tab or discards it."
+    "description": "Settings row title. Back on a tab another app opened, once the tab has no earlier page, leaves HourBrowse; this sets whether that asks, keeps the tab or discards it."
   },
   "rememberedPrompt_keepExternalTabDescription": "When back returns you to the other app, keep the tab, discard it, or ask each time",
   "@rememberedPrompt_keepExternalTabDescription": {

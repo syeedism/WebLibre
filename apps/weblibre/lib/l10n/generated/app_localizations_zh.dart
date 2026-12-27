@@ -69,7 +69,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get profileCopy_dataDescription => '标签页、历史记录、书签、设置和已保存的网站登录信息';
 
   @override
-  String get profileCopy_secretDataDescription => 'WebLibre 账户登录信息、同步设置和代理详情';
+  String get profileCopy_secretDataDescription => 'HourBrowse 账户登录信息、同步设置和代理详情';
 
   @override
   String get profileCopy_cannotBeUndone => '此操作无法撤销。';
@@ -78,25 +78,25 @@ class AppLocalizationsZh extends AppLocalizations {
   String get profileCopy_nothingChanged => '未做任何更改。';
 
   @override
-  String get profileCopy_restartsToWork => 'WebLibre 必须重启才能执行此操作。';
+  String get profileCopy_restartsToWork => 'HourBrowse 必须重启才能执行此操作。';
 
   @override
   String get profileCopy_asksPasswordAfterRestart =>
-      '重启后，WebLibre 会要求输入备份文件的密码。';
+      '重启后，HourBrowse 会要求输入备份文件的密码。';
 
   @override
-  String get profileCopy_reopenToContinue => '请关闭 WebLibre 后重新打开。';
+  String get profileCopy_reopenToContinue => '请关闭 HourBrowse 后重新打开。';
 
   @override
-  String get profileCopy_signedInFromBackup => '恢复后的配置文件将使用备份中的 WebLibre 账户。';
+  String get profileCopy_signedInFromBackup => '恢复后的配置文件将使用备份中的 HourBrowse 账户。';
 
   @override
   String get profileCopy_olderBackupKeepsCredentials =>
-      '由旧版 WebLibre 创建的备份不包含这些信息，此时配置文件会保留其现有的登录信息。';
+      '由旧版 HourBrowse 创建的备份不包含这些信息，此时配置文件会保留其现有的登录信息。';
 
   @override
   String profileCopy_restartCouldNotBeScheduled(String nothingChanged) {
-    return 'WebLibre 无法安排此操作所需的重启。$nothingChanged';
+    return 'HourBrowse 无法安排此操作所需的重启。$nothingChanged';
   }
 
   @override
@@ -168,7 +168,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get about_githubTitle => 'GitHub';
 
   @override
-  String get account_screenTitle => 'WebLibre 账户';
+  String get account_screenTitle => 'HourBrowse 账户';
 
   @override
   String get account_searchHint => '搜索账户设置';
@@ -195,7 +195,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get account_sectionEncryptedSync => '加密同步';
 
   @override
-  String get account_signInTitle => '登录 WebLibre 账户';
+  String get account_signInTitle => '登录 HourBrowse 账户';
 
   @override
   String get account_signInKeywords => '登录,账户,账号,身份验证';
@@ -292,12 +292,12 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String account_adoptBodyUsable(String name) {
-    return 'WebLibre 保留了 $name 的登录信息，它来自各配置文件拥有独立账户之前。它并非来自备份，此设备上也没有任何记录表明它属于哪个配置文件，因此 WebLibre 不会进行猜测。';
+    return 'HourBrowse 保留了 $name 的登录信息，它来自各配置文件拥有独立账户之前。它并非来自备份，此设备上也没有任何记录表明它属于哪个配置文件，因此 HourBrowse 不会进行猜测。';
   }
 
   @override
   String get account_adoptBodyUnusable =>
-      'WebLibre 保留了各配置文件拥有独立账户之前的登录信息，但已保存的数据已损坏，无法用于登录。唯一的办法是重新登录；移除它即可清除此消息。';
+      'HourBrowse 保留了各配置文件拥有独立账户之前的登录信息，但已保存的数据已损坏，无法用于登录。唯一的办法是重新登录；移除它即可清除此消息。';
 
   @override
   String get account_adoptRetryError => '操作未成功。请检查网络连接后重试。';
@@ -337,7 +337,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get account_signingInEllipsis => '正在登录…';
 
   @override
-  String get account_completeSignInInApp => '请在 WebLibre 中完成登录';
+  String get account_completeSignInInApp => '请在 HourBrowse 中完成登录';
 
   @override
   String get account_tooltipSignOut => '退出登录';
@@ -346,7 +346,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get account_signOutConfirmTitle => '退出登录？';
 
   @override
-  String get account_signOutConfirmContent => '确定要退出你的 WebLibre 账户吗？';
+  String get account_signOutConfirmContent => '确定要退出你的 HourBrowse 账户吗？';
 
   @override
   String get account_resetSyncKeyTitle => '重置同步密钥';
@@ -751,7 +751,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String addons_removeConfirmContent(String name) {
-    return '要从 WebLibre 中移除 $name 吗？';
+    return '要从 HourBrowse 中移除 $name 吗？';
   }
 
   @override
@@ -770,7 +770,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get addons_switchEnabledTitle => '已启用';
 
   @override
-  String get addons_switchEnabledSubtitleAllow => '允许此扩展在 WebLibre 中运行。';
+  String get addons_switchEnabledSubtitleAllow => '允许此扩展在 HourBrowse 中运行。';
 
   @override
   String get addons_switchEnabledSubtitleCannot => '无法安全地启用此扩展。';
@@ -803,7 +803,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get addons_menuFilterListsTitle => '过滤列表';
 
   @override
-  String get addons_menuFilterListsSubtitle => '管理过滤列表并开启 WebLibre 推荐的过滤规则';
+  String get addons_menuFilterListsSubtitle => '管理过滤列表并开启 HourBrowse 推荐的过滤规则';
 
   @override
   String get addons_permissionsTitle => '权限';
@@ -991,7 +991,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get addons_statusSoftBlockedDisabled => '此扩展已被软屏蔽，但仍可重新启用。';
 
   @override
-  String get addons_statusUnsupported => '此扩展已安装，但 WebLibre 目前不支持它。';
+  String get addons_statusUnsupported => '此扩展已安装，但 HourBrowse 目前不支持它。';
 
   @override
   String get addons_permissionBookmarks => '读取和修改书签';
@@ -1107,7 +1107,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get appLinks_dialogTitleGeneric => '在其他应用中打开？';
 
   @override
-  String get appLinks_dialogBody => '此链接由 WebLibre 以外的应用处理。';
+  String get appLinks_dialogBody => '此链接由 HourBrowse 以外的应用处理。';
 
   @override
   String appLinks_dialogRememberFor(String scope) {
@@ -1176,7 +1176,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get appUpdate_appUpdates => '应用更新';
 
   @override
-  String get appUpdate_settingsTileSubtitle => '检查并安装 WebLibre 的新版本';
+  String get appUpdate_settingsTileSubtitle => '检查并安装 HourBrowse 的新版本';
 
   @override
   String get appUpdate_statusSectionTitle => '状态';
@@ -1196,7 +1196,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get appUpdate_statusIdle => '尚未检查';
 
   @override
-  String get appUpdate_statusUpToDate => 'WebLibre 已是最新版本';
+  String get appUpdate_statusUpToDate => 'HourBrowse 已是最新版本';
 
   @override
   String appUpdate_lastChecked(String time) {
@@ -1249,7 +1249,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get appUpdate_statusReadyUnknownVersion => '更新已就绪';
 
   @override
-  String get appUpdate_statusAwaitingPermission => '请允许 WebLibre 安装更新';
+  String get appUpdate_statusAwaitingPermission => '请允许 HourBrowse 安装更新';
 
   @override
   String get appUpdate_statusAwaitingUserAction => '等待确认';
@@ -1355,7 +1355,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String appUpdate_installedByOther(String app) {
-    return '此版本由 $app 安装。如果由 $app 负责更新 WebLibre，可以在此关闭自动检查。';
+    return '此版本由 $app 安装。如果由 $app 负责更新 HourBrowse，可以在此关闭自动检查。';
   }
 
   @override
@@ -1375,21 +1375,21 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get appUpdate_failureRoutingUnavailable =>
-      'WebLibre 设定使用的连接不可用，因此无法检查更新。';
+      'HourBrowse 设定使用的连接不可用，因此无法检查更新。';
 
   @override
   String get appUpdate_failureMetadataInvalid => '无法验证更新信息。';
 
   @override
   String get appUpdate_failureClientTooOld =>
-      '此版本的 WebLibre 无法读取当前的更新信息。请手动安装最新版本。';
+      '此版本的 HourBrowse 无法读取当前的更新信息。请手动安装最新版本。';
 
   @override
   String get appUpdate_failureMetadataExpired => '无法验证更新信息。请检查设备的日期和时间。';
 
   @override
   String get appUpdate_failureMetadataRollback =>
-      '更新服务器发送的信息比 WebLibre 已有的信息更旧。';
+      '更新服务器发送的信息比 HourBrowse 已有的信息更旧。';
 
   @override
   String get appUpdate_failureMetadataPredatesBuild => '此版本的更新信息尚未发布。请稍后重试。';
@@ -1414,10 +1414,10 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get appUpdate_failureApkIdentityMismatch =>
-      '下载的更新适用于其他 WebLibre 构建版本，已被删除。';
+      '下载的更新适用于其他 HourBrowse 构建版本，已被删除。';
 
   @override
-  String get appUpdate_failureSignerUntrusted => '下载的更新并非由 WebLibre 签名，已被删除。';
+  String get appUpdate_failureSignerUntrusted => '下载的更新并非由 HourBrowse 签名，已被删除。';
 
   @override
   String get appUpdate_failureAuthorizationStale =>
@@ -1430,7 +1430,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get appUpdate_failureStateCorrupt => '更新验证数据已损坏。请重置后重新检查。';
 
   @override
-  String get appUpdate_failureInstallPermissionDenied => 'WebLibre 未获准安装更新。';
+  String get appUpdate_failureInstallPermissionDenied => 'HourBrowse 未获准安装更新。';
 
   @override
   String get appUpdate_failureInstallCancelled => '安装已取消。';
@@ -1455,7 +1455,8 @@ class AppLocalizationsZh extends AppLocalizations {
       'Google Play 未为当前登录的账号管理此安装，因此无法在此检查更新。';
 
   @override
-  String get appUpdate_failurePlayUnavailable => 'Google Play 目前无法更新 WebLibre。';
+  String get appUpdate_failurePlayUnavailable =>
+      'Google Play 目前无法更新 HourBrowse。';
 
   @override
   String get appUpdate_failurePlayError => '无法通过 Google Play 检查。';
@@ -1483,11 +1484,11 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String appUpdate_announcement(String version) {
-    return 'WebLibre $version 现已推出';
+    return 'HourBrowse $version 现已推出';
   }
 
   @override
-  String get appUpdate_announcementUnknownVersion => '有可用的 WebLibre 更新';
+  String get appUpdate_announcementUnknownVersion => '有可用的 HourBrowse 更新';
 
   @override
   String get appUpdate_announcementView => '查看';
@@ -1508,7 +1509,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get appUpdate_permissionDialogBody =>
-      'Android 需要为 WebLibre 授予“安装未知应用”权限。此权限仅用于 WebLibre 自身经过验证的更新。';
+      'Android 需要为 HourBrowse 授予“安装未知应用”权限。此权限仅用于 HourBrowse 自身经过验证的更新。';
 
   @override
   String get appUpdate_permissionDialogOpenSettings => '打开设置';
@@ -1518,11 +1519,11 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get appUpdate_installDialogBody =>
-      'Android 会请你确认更新。随后 WebLibre 将关闭以安装更新。安装完成后请重新打开。';
+      'Android 会请你确认更新。随后 HourBrowse 将关闭以安装更新。安装完成后请重新打开。';
 
   @override
   String get appUpdate_installDialogBodyPrivateTabs =>
-      'Android 会请你确认更新。随后 WebLibre 将关闭以安装更新。安装完成后请重新打开。隐私标签页将被关闭。';
+      'Android 会请你确认更新。随后 HourBrowse 将关闭以安装更新。安装完成后请重新打开。隐私标签页将被关闭。';
 
   @override
   String get bangs_menuTitle => 'Bang 快捷搜索';
@@ -1637,7 +1638,7 @@ class AppLocalizationsZh extends AppLocalizations {
       '将空格编码为 + 而非 %20。部分网站要求使用其中一种格式。';
 
   @override
-  String get bangs_tooltipOfficialSearch => 'WebLibre 官方搜索';
+  String get bangs_tooltipOfficialSearch => 'HourBrowse 官方搜索';
 
   @override
   String get bangs_tooltipCustomizeAsOwn => '自定义为你自己的 Bang';
@@ -2134,13 +2135,13 @@ class AppLocalizationsZh extends AppLocalizations {
   String get browserActions_moveToBackgroundTitle => '最小化';
 
   @override
-  String get browserActions_moveToBackgroundDescription => '将 WebLibre 转到后台';
+  String get browserActions_moveToBackgroundDescription => '将 HourBrowse 转到后台';
 
   @override
   String get browserActions_quitBrowserTitle => '退出';
 
   @override
-  String get browserActions_quitBrowserDescription => '关闭所有标签页并退出 WebLibre';
+  String get browserActions_quitBrowserDescription => '关闭所有标签页并退出 HourBrowse';
 
   @override
   String get browserActions_categoryCreate => '新建';
@@ -2228,7 +2229,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get browserActions_showAboutTitle => '关于';
 
   @override
-  String get browserActions_showAboutDescription => '关于 WebLibre';
+  String get browserActions_showAboutDescription => '关于 HourBrowse';
 
   @override
   String get browserActions_newContainerTitle => '新建容器';
@@ -4013,14 +4014,14 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get browser_freezeWindowsUnknown =>
-      '未冻结容器，因为 WebLibre 无法检查哪些网页应用和自定义标签页在使用其存储。请重试。';
+      '未冻结容器，因为 HourBrowse 无法检查哪些网页应用和自定义标签页在使用其存储。请重试。';
 
   @override
   String get browser_undoWaitsForSiteData => '在其网站数据被删除之前，此标签页无法恢复';
 
   @override
   String get browser_resumeFreezeStateUnknown =>
-      '未恢复该容器，因为 WebLibre 无法确认哪些内容已冻结。请重试。';
+      '未恢复该容器，因为 HourBrowse 无法确认哪些内容已冻结。请重试。';
 
   @override
   String get browser_freezeBusy => '此容器正忙。请稍后重试。';
@@ -4180,9 +4181,9 @@ class AppLocalizationsZh extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          'WebLibre 记录哪些容器已冻结的数据已损坏，为安全起见，已冻结全部 $count 个拥有独立 Cookie 存储的容器。需要让某个容器的网站再次运行时，请逐个恢复。',
+          'HourBrowse 记录哪些容器已冻结的数据已损坏，为安全起见，已冻结全部 $count 个拥有独立 Cookie 存储的容器。需要让某个容器的网站再次运行时，请逐个恢复。',
       one:
-          'WebLibre 记录哪些容器已冻结的数据已损坏，为安全起见，已冻结拥有独立 Cookie 存储的容器。需要让其网站再次运行时，请恢复它。',
+          'HourBrowse 记录哪些容器已冻结的数据已损坏，为安全起见，已冻结拥有独立 Cookie 存储的容器。需要让其网站再次运行时，请恢复它。',
     );
     return '$_temp0';
   }
@@ -4192,7 +4193,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get browser_freezeRecoveryFailed =>
-      'WebLibre 无法还原哪些容器已冻结，因此目前所有容器都保持冻结';
+      'HourBrowse 无法还原哪些容器已冻结，因此目前所有容器都保持冻结';
 
   @override
   String browser_containerDeletionNotFinished(String container) {
@@ -6364,10 +6365,10 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get splitView_frozenToBeSafeDetail =>
-      'WebLibre 记录冻结容器的数据已损坏。恢复容器即可加载此标签页。';
+      'HourBrowse 记录冻结容器的数据已损坏。恢复容器即可加载此标签页。';
 
   @override
-  String get splitView_frozenRecoveryTitle => '在 WebLibre 还原冻结容器记录之前保持冻结';
+  String get splitView_frozenRecoveryTitle => '在 HourBrowse 还原冻结容器记录之前保持冻结';
 
   @override
   String get splitView_couldNotOpen => '无法打开分屏视图';
@@ -6470,11 +6471,11 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get tabs_freezeRecoveryRestoring =>
-      'WebLibre 记录哪些容器已冻结的数据已损坏。在还原之前，每个拥有独立 Cookie 存储的容器都会保持冻结。';
+      'HourBrowse 记录哪些容器已冻结的数据已损坏。在还原之前，每个拥有独立 Cookie 存储的容器都会保持冻结。';
 
   @override
   String get tabs_freezeRecoveryFailed =>
-      'WebLibre 记录哪些容器已冻结的数据已损坏，且还原未能完成。在完成之前，每个拥有独立 Cookie 存储的容器都会保持冻结。';
+      'HourBrowse 记录哪些容器已冻结的数据已损坏，且还原未能完成。在完成之前，每个拥有独立 Cookie 存储的容器都会保持冻结。';
 
   @override
   String tabs_deleteContainerLockedTabs(int count) {
@@ -6497,11 +6498,11 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get tabs_deleteContainerFreezeStateUnknown =>
-      '未删除该容器，因为 WebLibre 无法确认它是否已冻结。请重试。';
+      '未删除该容器，因为 HourBrowse 无法确认它是否已冻结。请重试。';
 
   @override
   String get tabs_deleteContainerWindowsUnknown =>
-      '未删除容器，因为 WebLibre 无法检查哪些网页应用和自定义标签页在使用其存储。请重试。';
+      '未删除容器，因为 HourBrowse 无法检查哪些网页应用和自定义标签页在使用其存储。请重试。';
 
   @override
   String get tabs_deleteContainerSiteDataPending => '容器已删除；网站数据清理待完成';
@@ -6754,7 +6755,7 @@ class AppLocalizationsZh extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '未使用 $count 分钟后，仅在 WebLibre 打开时计时',
+      other: '未使用 $count 分钟后，仅在 HourBrowse 打开时计时',
     );
     return '$_temp0';
   }
@@ -6764,14 +6765,14 @@ class AppLocalizationsZh extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '未使用 $count 小时后，仅在 WebLibre 打开时计时',
+      other: '未使用 $count 小时后，仅在 HourBrowse 打开时计时',
     );
     return '$_temp0';
   }
 
   @override
   String get tabs_autoFreezeExplanation =>
-      '在你选定的时间内，此容器的所有标签页都未被使用时，会自动冻结它。仅计算 WebLibre 处于打开状态的时间。冻结会卸载其标签页，并停止它在后台运行的一切（包括通知），直到你恢复它。如果其中某个标签页正在播放媒体、处于通话中、有下载任务，或被设为“保持唤醒”，冻结会等待。输入的文字会让冻结一直等待，直到容器闲置满一小时；之后文字可能会丢失。';
+      '在你选定的时间内，此容器的所有标签页都未被使用时，会自动冻结它。仅计算 HourBrowse 处于打开状态的时间。冻结会卸载其标签页，并停止它在后台运行的一切（包括通知），直到你恢复它。如果其中某个标签页正在播放媒体、处于通话中、有下载任务，或被设为“保持唤醒”，冻结会等待。输入的文字会让冻结一直等待，直到容器闲置满一小时；之后文字可能会丢失。';
 
   @override
   String get tabs_isolatedAppLinkSettings => '独立的应用链接设置';
@@ -7171,7 +7172,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get gestures_indexSuggestAfterSubtitle => '显示建议前需要绘制的笔画数';
 
   @override
-  String get intentGatekeeper_dialogTitle => '在 WebLibre 中打开链接？';
+  String get intentGatekeeper_dialogTitle => '在 HourBrowse 中打开链接？';
 
   @override
   String intentGatekeeper_appIsTryingToOpenLink(
@@ -7289,7 +7290,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get onboarding_welcomeBackTitle => '欢迎回来！';
 
   @override
-  String get onboarding_welcomeTitle => '欢迎使用 WebLibre';
+  String get onboarding_welcomeTitle => '欢迎使用 HourBrowse';
 
   @override
   String get onboarding_modeRestoreTitle => '从备份恢复';
@@ -7334,7 +7335,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get onboarding_aiWarningPoint1 =>
-      'WebLibre 会读取你已打开标签页的标题，并建议每个标签页应放入哪个容器以及容器的名称。';
+      'HourBrowse 会读取你已打开标签页的标题，并建议每个标签页应放入哪个容器以及容器的名称。';
 
   @override
   String get onboarding_aiWarningPoint2 => 'AI 功能完全在此设备上运行，所有数据都保留在设备上。';
@@ -7364,14 +7365,15 @@ class AppLocalizationsZh extends AppLocalizations {
   String get onboarding_permissionsNotificationsTitle => '通知';
 
   @override
-  String get onboarding_permissionsNotificationsSubtitle => '让 WebLibre 显示下载进度';
+  String get onboarding_permissionsNotificationsSubtitle =>
+      '让 HourBrowse 显示下载进度';
 
   @override
   String get onboarding_permissionsDefaultBrowserTitle => '默认浏览器';
 
   @override
   String get onboarding_permissionsDefaultBrowserSubtitle =>
-      '将 WebLibre 设为默认浏览器';
+      '将 HourBrowse 设为默认浏览器';
 
   @override
   String get onboarding_privacyBrowserLanguagesTitle => '网站语言';
@@ -7402,7 +7404,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get onboarding_webEngineHardeningTitle => '推荐的安全设置';
 
   @override
-  String get onboarding_webEngineHardeningSubtitle => '开启 WebLibre 推荐的所有安全设置';
+  String get onboarding_webEngineHardeningSubtitle => '开启 HourBrowse 推荐的所有安全设置';
 
   @override
   String get onboarding_fingerprintProtectionTitle => '隐藏可识别此设备的信息';
@@ -7453,7 +7455,7 @@ class AppLocalizationsZh extends AppLocalizations {
       '还会隐藏 Cookie 横幅、社交媒体按钮和其他烦人元素';
 
   @override
-  String get onboarding_presetTitle => 'WebLibre 应该显示多少功能？';
+  String get onboarding_presetTitle => 'HourBrowse 应该显示多少功能？';
 
   @override
   String get onboarding_presetAverageTitle => '随便逛逛';
@@ -7595,15 +7597,15 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get onboarding_setupStepFailedUBlock =>
-      '无法安装 uBlock Origin。WebLibre 会在下次启动时重试。';
+      '无法安装 uBlock Origin。HourBrowse 会在下次启动时重试。';
 
   @override
   String get onboarding_setupStepFailedFilters =>
-      '无法开启 uBlock Origin 的推荐过滤规则。WebLibre 会在下次启动时重试。';
+      '无法开启 uBlock Origin 的推荐过滤规则。HourBrowse 会在下次启动时重试。';
 
   @override
   String get onboarding_setupStepFailedHardening =>
-      '部分推荐的安全设置无法开启。WebLibre 会在下次启动时重试。';
+      '部分推荐的安全设置无法开启。HourBrowse 会在下次启动时重试。';
 
   @override
   String get onboarding_searchStepTitle => '搜索';
@@ -7739,7 +7741,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get proxy_autostartLabel => '自启动';
 
   @override
-  String get proxy_autostartTooltip => '随 WebLibre 启动';
+  String get proxy_autostartTooltip => '随 HourBrowse 启动';
 
   @override
   String proxy_egressIpTooltip(String ip) {
@@ -7880,7 +7882,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String proxy_wireGuardTrademarkDisclaimer(String brand) {
-    return '$brand 是 Jason A. Donenfeld 的注册商标，保留所有权利。WebLibre 未获得 Jason A. Donenfeld 的认可或赞助，也与其无任何关联。';
+    return '$brand 是 Jason A. Donenfeld 的注册商标，保留所有权利。HourBrowse 未获得 Jason A. Donenfeld 的认可或赞助，也与其无任何关联。';
   }
 
   @override
@@ -7910,7 +7912,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get proxy_startAutomaticallySubtitle =>
-      'WebLibre 启动时连接此配置，使用它的标签页无需提示即可就绪';
+      'HourBrowse 启动时连接此配置，使用它的标签页无需提示即可就绪';
 
   @override
   String proxy_dnsOverrideExplanation(String brand) {
@@ -8122,7 +8124,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get proxy_importNoImportableProxy =>
-      '此 sing-box 配置中没有 WebLibre 可导入的代理。';
+      '此 sing-box 配置中没有 HourBrowse 可导入的代理。';
 
   @override
   String get proxy_importMissingType => '该 sing-box 出站缺少“type”。';
@@ -8134,12 +8136,12 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String proxy_importDetourThroughOtherOutbound(String tag) {
-    return '此代理通过其配置中的另一个出站“$tag”进行连接。WebLibre 无法串联代理，而直接连接会向该服务器暴露你的 IP 地址。';
+    return '此代理通过其配置中的另一个出站“$tag”进行连接。HourBrowse 无法串联代理，而直接连接会向该服务器暴露你的 IP 地址。';
   }
 
   @override
   String proxy_importUnresolvedDetour(String tag) {
-    return '此代理通过“$tag”进行连接，而它定义在配置的其他位置。请导入完整配置，以便 WebLibre 检查“$tag”的作用。';
+    return '此代理通过“$tag”进行连接，而它定义在配置的其他位置。请导入完整配置，以便 HourBrowse 检查“$tag”的作用。';
   }
 
   @override
@@ -8931,10 +8933,11 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get settings_mlDownloadsClearDialogContent =>
-      '这将清除此配置文件已下载的 AI 模型和 ONNX 运行时文件，需要时会重新下载。重试机器学习功能前请重启 WebLibre。';
+      '这将清除此配置文件已下载的 AI 模型和 ONNX 运行时文件，需要时会重新下载。重试机器学习功能前请重启 HourBrowse。';
 
   @override
-  String get settings_mlDownloadsClearedMessage => '机器学习下载已清除。重试前请重启 WebLibre。';
+  String get settings_mlDownloadsClearedMessage =>
+      '机器学习下载已清除。重试前请重启 HourBrowse。';
 
   @override
   String settings_mlDownloadsClearFailedMessage(String error) {
@@ -9069,7 +9072,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settings_externalLinkHandlingKeywords => 'intent,外部链接';
 
   @override
-  String get settings_externalLinkHandlingSubtitle => '选择外部链接在 WebLibre 中的打开方式';
+  String get settings_externalLinkHandlingSubtitle =>
+      '选择外部链接在 HourBrowse 中的打开方式';
 
   @override
   String get settings_promptOptionLabel => '询问';
@@ -9840,10 +9844,11 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settings_defaultBrowserTileKeywords => '系统浏览器';
 
   @override
-  String get settings_defaultBrowserTileSubtitleSet => 'WebLibre 是你的默认浏览器';
+  String get settings_defaultBrowserTileSubtitleSet => 'HourBrowse 是你的默认浏览器';
 
   @override
-  String get settings_defaultBrowserTileSubtitleNotSet => '将 WebLibre 设为默认浏览器';
+  String get settings_defaultBrowserTileSubtitleNotSet =>
+      '将 HourBrowse 设为默认浏览器';
 
   @override
   String get settings_defaultBrowserButtonDefault => '默认';
@@ -9948,7 +9953,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get settings_appLanguageTranslationsNote =>
-      '翻译刚刚推出，可能不完整或不准确，因此在你选择其他语言之前，WebLibre 将使用英语。选择“系统默认”即可跟随设备语言。';
+      '翻译刚刚推出，可能不完整或不准确，因此在你选择其他语言之前，HourBrowse 将使用英语。选择“系统默认”即可跟随设备语言。';
 
   @override
   String get settings_refreshRateTitle => '刷新率';
@@ -10042,7 +10047,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settings_defaultBrowserSectionKeywords => '浏览器默认设置';
 
   @override
-  String get settings_indexDefaultBrowserSubtitle => '将 WebLibre 设为默认浏览器';
+  String get settings_indexDefaultBrowserSubtitle => '将 HourBrowse 设为默认浏览器';
 
   @override
   String get settings_appearanceSectionTitle => '外观';
@@ -10057,7 +10062,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settings_indexAppLanguageKeywords => '语言,翻译,界面语言,locale';
 
   @override
-  String get settings_indexAppLanguageSubtitle => '选择 WebLibre 自身界面使用的语言';
+  String get settings_indexAppLanguageSubtitle => '选择 HourBrowse 自身界面使用的语言';
 
   @override
   String get settings_indexRefreshRateSubtitle => '请求高或低的屏幕刷新率（Android）';
@@ -10458,18 +10463,18 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get settings_autoDeleteBrowsingDataSubtitle =>
-      '在退出时或每次启动 WebLibre 时删除所选的浏览数据';
+      '在退出时或每次启动 HourBrowse 时删除所选的浏览数据';
 
   @override
   String get settings_autoDeleteBrowsingDataQuitOnlySubtitle =>
-      '在退出 WebLibre 时删除所选的浏览数据';
+      '在退出 HourBrowse 时删除所选的浏览数据';
 
   @override
   String get settings_autoDeleteOnStartTitle => '启动时也删除';
 
   @override
   String get settings_autoDeleteOnStartSubtitle =>
-      '适用于未通过“退出”结束的会话，例如 WebLibre 被划掉或被 Android 在后台关闭。关闭此项后，这类会话的数据会保留到下次退出。';
+      '适用于未通过“退出”结束的会话，例如 HourBrowse 被划掉或被 Android 在后台关闭。关闭此项后，这类会话的数据会保留到下次退出。';
 
   @override
   String get settings_confirmBeforeQuitTitle => '退出前确认';
@@ -10480,7 +10485,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get settings_confirmBeforeQuitSubtitle =>
-      '在“退出”关闭 WebLibre 前询问。长按“退出”可跳过询问。';
+      '在“退出”关闭 HourBrowse 前询问。长按“退出”可跳过询问。';
 
   @override
   String get settings_trackingProtectionExceptionsSearchHint => '搜索例外网址';
@@ -10755,7 +10760,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get settings_uBlockFilterListsTileSubtitle =>
-      '管理过滤列表并开启 WebLibre 推荐的过滤规则';
+      '管理过滤列表并开启 HourBrowse 推荐的过滤规则';
 
   @override
   String get settings_fissionEnabledTitle => 'Fission（站点隔离）';
@@ -10809,7 +10814,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get settings_blockAppsOpeningBrowserSubtitle =>
-      '打开其他应用发送给 WebLibre 的链接前先询问。';
+      '打开其他应用发送给 HourBrowse 的链接前先询问。';
 
   @override
   String get settings_managedAppsSectionHeader => '已管理的应用';
@@ -10926,7 +10931,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get settings_transferExportFolderRefused =>
-      'WebLibre 已无法保存到导出文件夹。请重新选择该文件夹后重试：再次选择同一文件夹即可恢复访问权限。';
+      'HourBrowse 已无法保存到导出文件夹。请重新选择该文件夹后重试：再次选择同一文件夹即可恢复访问权限。';
 
   @override
   String get settings_transferExportFolderFull => '导出文件夹所在的存储空间已满。请释放空间后重试。';
@@ -10954,7 +10959,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get settings_transferImportNothingApplicable =>
-      '此导出中没有此版本 WebLibre 可以应用的内容。';
+      '此导出中没有此版本 HourBrowse 可以应用的内容。';
 
   @override
   String get settings_transferImportedSuccess => '设置已导入';
@@ -10998,14 +11003,14 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settings_importErrorNotJson => '这不是 JSON 文件。';
 
   @override
-  String get settings_importErrorNotSettingsExport => '这不是 WebLibre 设置导出文件。';
+  String get settings_importErrorNotSettingsExport => '这不是 HourBrowse 设置导出文件。';
 
   @override
   String get settings_importErrorMissingFormatVersion => '导出文件未注明其格式版本。';
 
   @override
   String settings_importErrorNewerFormatVersion(int version, int supported) {
-    return '此导出文件由较新版本的 WebLibre 生成（格式 $version，此版本最高只能读取 $supported）。请更新应用后重试。';
+    return '此导出文件由较新版本的 HourBrowse 生成（格式 $version，此版本最高只能读取 $supported）。请更新应用后重试。';
   }
 
   @override
@@ -11023,12 +11028,12 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String settings_importErrorUnreadablePrefsLine(String section, String line) {
-    return '“$section”部分中有一行 WebLibre 无法读取：“$line”。导入它会重置首选项，而不是恢复它们。';
+    return '“$section”部分中有一行 HourBrowse 无法读取：“$line”。导入它会重置首选项，而不是恢复它们。';
   }
 
   @override
   String settings_importErrorNotPrefsSnapshot(String section) {
-    return '“$section”部分不是 WebLibre 首选项快照。';
+    return '“$section”部分不是 HourBrowse 首选项快照。';
   }
 
   @override
@@ -11038,7 +11043,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String settings_importErrorUnreadablePref(String section, String pref) {
-    return '“$section”部分包含一项 WebLibre 无法回读的首选项：“$pref”。';
+    return '“$section”部分包含一项 HourBrowse 无法回读的首选项：“$pref”。';
   }
 
   @override
@@ -11047,7 +11052,7 @@ class AppLocalizationsZh extends AppLocalizations {
     int version,
     int supported,
   ) {
-    return '“$section”部分由较新版本的 WebLibre 生成（架构 $version，此版本最高只能读取 $supported）。请更新应用后重试。';
+    return '“$section”部分由较新版本的 HourBrowse 生成（架构 $version，此版本最高只能读取 $supported）。请更新应用后重试。';
   }
 
   @override
@@ -11479,7 +11484,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get settings_ublockApplyHardeningsDialogMessage =>
-      '这将开启 WebLibre 选定的额外过滤列表，并添加一个移除链接中跟踪部分的列表。';
+      '这将开启 HourBrowse 选定的额外过滤列表，并添加一个移除链接中跟踪部分的列表。';
 
   @override
   String get settings_ublockInfoBannerMessage =>
@@ -11504,11 +11509,11 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settings_ublockQuickApplyHardeningsSubtitle => '启用一组精选的额外过滤规则列表。';
 
   @override
-  String get settings_ublockManageTitle => '由 WebLibre 管理';
+  String get settings_ublockManageTitle => '由 HourBrowse 管理';
 
   @override
   String get settings_ublockManageSubtitle =>
-      'WebLibre 会在下次浏览器启动时控制 uBlock Origin 启用的过滤规则列表。';
+      'HourBrowse 会在下次浏览器启动时控制 uBlock Origin 启用的过滤规则列表。';
 
   @override
   String get settings_ublockManageHint => '启用管理后将以 uBO 的常用基础列表为起点，并保留“我的过滤规则”。';
@@ -11530,7 +11535,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get settings_ublockExternalListsHint =>
-      '原始网址会作为外部列表转发给 uBlock Origin。描述仅在 WebLibre 中显示。';
+      '原始网址会作为外部列表转发给 uBlock Origin。描述仅在 HourBrowse 中显示。';
 
   @override
   String get settings_ublockNoExternalLists => '未配置外部列表。';
@@ -11695,7 +11700,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settings_categoryExtensionsSubtitle => '安装和管理扩展来源';
 
   @override
-  String get settings_categoryAccountTitle => 'WebLibre 账户';
+  String get settings_categoryAccountTitle => 'HourBrowse 账户';
 
   @override
   String get settings_categoryAccountKeywords => '账户,账号,订阅';
@@ -11794,7 +11799,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get settings_indexAppOpeningProtectionSubtitle =>
-      '控制哪些应用可以直接启动 WebLibre';
+      '控制哪些应用可以直接启动 HourBrowse';
 
   @override
   String get settings_privacySectionDataManagementTitle => '数据管理';
@@ -12227,7 +12232,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settings_showFaviconsSubtitle => '在标签页列表视图中显示网站图标而非页面缩略图';
 
   @override
-  String get settings_previewPageTitle => 'WebLibre 预览';
+  String get settings_previewPageTitle => 'HourBrowse 预览';
 
   @override
   String get settings_previewTabNews => '新闻';
@@ -12354,7 +12359,7 @@ class AppLocalizationsZh extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '此文件中有 $count 个部分（$sections）无法被此版本的 WebLibre 读取，将被跳过。',
+      other: '此文件中有 $count 个部分（$sections）无法被此版本的 HourBrowse 读取，将被跳过。',
     );
     return '$_temp0';
   }
@@ -12529,7 +12534,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get settings_categoryFeatureControlTitle => '功能管理';
 
   @override
-  String get settings_categoryFeatureControlSubtitle => '选择 WebLibre 显示哪些功能';
+  String get settings_categoryFeatureControlSubtitle => '选择 HourBrowse 显示哪些功能';
 
   @override
   String get settings_categoryFeatureControlKeywords =>
@@ -12537,7 +12542,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get settings_featureControlIntro =>
-      '隐藏不用的功能，让 WebLibre 保持简洁。功能隐藏期间，其设置使用默认值。你的更改会被保留，再次显示后重新生效。连接以及你创建的内容会继续工作。';
+      '隐藏不用的功能，让 HourBrowse 保持简洁。功能隐藏期间，其设置使用默认值。你的更改会被保留，再次显示后重新生效。连接以及你创建的内容会继续工作。';
 
   @override
   String get settings_featureControlHiddenInUse => '功能已隐藏。你已经设置好的内容会继续工作。';
@@ -12587,7 +12592,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get settings_autoSleepTabsSubtitle =>
-      'WebLibre 打开期间，会卸载你一段时间没有查看的标签页。点按休眠标签页上的“唤醒”即可重新加载。';
+      'HourBrowse 打开期间，会卸载你一段时间没有查看的标签页。点按休眠标签页上的“唤醒”即可重新加载。';
 
   @override
   String get settings_autoSleepTabsKeywords =>
@@ -13072,12 +13077,12 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String tor_startAutomaticallySectionSubtitle(String brand) {
-    return 'WebLibre 启动时连接 $brand 服务';
+    return 'HourBrowse 启动时连接 $brand 服务';
   }
 
   @override
   String tor_startAutomaticallySubtitle(String brand) {
-    return 'WebLibre 启动时连接 $brand 服务，使用它的标签页无需提示即可就绪';
+    return 'HourBrowse 启动时连接 $brand 服务，使用它的标签页无需提示即可就绪';
   }
 
   @override
@@ -13180,7 +13185,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String tor_trademarkDisclaimer(String brand) {
-    return '$brand 是 The Tor Project 的商标，保留所有权利。WebLibre 未获得 Tor Project 的认可或赞助，也与其无任何关联。';
+    return '$brand 是 The Tor Project 的商标，保留所有权利。HourBrowse 未获得 Tor Project 的认可或赞助，也与其无任何关联。';
   }
 
   @override
@@ -13227,7 +13232,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get user_restartingToTakeBackup => '正在重启以创建备份';
 
   @override
-  String get user_backupRestartsTitle => 'WebLibre 会重启来执行此操作';
+  String get user_backupRestartsTitle => 'HourBrowse 会重启来执行此操作';
 
   @override
   String user_backupRestartsSubtitle(String restartClosesCurrentProfile) {
@@ -13238,7 +13243,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get user_setPasswordNextTitle => '接下来设置密码';
 
   @override
-  String get user_setPasswordNextSubtitle => '重启后，WebLibre 会要求输入备份文件的密码。';
+  String get user_setPasswordNextSubtitle => '重启后，HourBrowse 会要求输入备份文件的密码。';
 
   @override
   String get user_verifyBackupIntegrityTitle => '验证备份完整性';
@@ -13251,11 +13256,11 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String user_tempDataSkippedSubtitle(String shortcutsNeedPinningAgain) {
-    return '不会保存缓存文件及其他 WebLibre 可以重建的数据。$shortcutsNeedPinningAgain';
+    return '不会保存缓存文件及其他 HourBrowse 可以重建的数据。$shortcutsNeedPinningAgain';
   }
 
   @override
-  String get user_accountDataIncludedTitle => '包含 WebLibre 账户数据';
+  String get user_accountDataIncludedTitle => '包含 HourBrowse 账户数据';
 
   @override
   String user_accountDataIncludedSubtitle(String profileSecretDataDescription) {
@@ -13263,7 +13268,7 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get user_closingToTakeBackup => '正在关闭 WebLibre 以创建备份…';
+  String get user_closingToTakeBackup => '正在关闭 HourBrowse 以创建备份…';
 
   @override
   String get user_actionBackup => '备份';
@@ -13301,7 +13306,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get user_backupFolderRefusedContent =>
-      'WebLibre 已无法在此文件夹中创建文件，即使该文件夹仍然存在。请重新选择它：再次选择同一文件夹即可恢复访问权限。如果仍然不行，请选择一个新文件夹，例如“文档”中的文件夹。';
+      'HourBrowse 已无法在此文件夹中创建文件，即使该文件夹仍然存在。请重新选择它：再次选择同一文件夹即可恢复访问权限。如果仍然不行，请选择一个新文件夹，例如“文档”中的文件夹。';
 
   @override
   String user_backupFolderStillRefused(String folderName) {
@@ -13375,7 +13380,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get user_lockMethodNoneTitle => '不锁定';
 
   @override
-  String get user_lockMethodNoneSubtitle => '在此设备上使用 WebLibre 的任何人都能打开此配置文件';
+  String get user_lockMethodNoneSubtitle => '在此设备上使用 HourBrowse 的任何人都能打开此配置文件';
 
   @override
   String get user_lockMethodDeviceTitle => '设备锁';
@@ -13398,7 +13403,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get user_profilePasswordUnrecoverableSubtitle =>
-      '没有密码，就无法打开、备份或删除此配置文件。此密码只锁定 WebLibre，不会加密配置文件的数据。';
+      '没有密码，就无法打开、备份或删除此配置文件。此密码只锁定 HourBrowse，不会加密配置文件的数据。';
 
   @override
   String get user_setProfilePasswordTitle => '设置配置文件密码';
@@ -13420,7 +13425,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get user_profilePasswordCheckFailed => '无法检查密码。请重试。';
 
   @override
-  String get user_profilePasswordInterrupted => '检查期间离开了 WebLibre。请重新输入密码。';
+  String get user_profilePasswordInterrupted => '检查期间离开了 HourBrowse。请重新输入密码。';
 
   @override
   String get user_profilePasswordSaveFailed => '无法设置密码。请重试。';
@@ -13491,7 +13496,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get user_lockInBackgroundTitle => '进入后台时锁定';
 
   @override
-  String get user_lockInBackgroundSubtitle => 'WebLibre 离开屏幕后立即锁定';
+  String get user_lockInBackgroundSubtitle => 'HourBrowse 离开屏幕后立即锁定';
 
   @override
   String get user_lockAfterTimeoutTitle => '超时后锁定';
@@ -13503,7 +13508,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get user_lockOnStartupTitle => '仅在启动时锁定';
 
   @override
-  String get user_lockOnStartupSubtitle => '启动时解锁一次，之后保持解锁状态，直到 WebLibre 完全关闭';
+  String get user_lockOnStartupSubtitle =>
+      '启动时解锁一次，之后保持解锁状态，直到 HourBrowse 完全关闭';
 
   @override
   String get user_timeoutFieldTitle => '超时时间';
@@ -13568,7 +13574,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get user_replaceExistingProfileSubtitle => '重启并用此备份覆盖一个配置文件';
 
   @override
-  String get user_newProfileNoSignInTitle => '新配置文件不包含 WebLibre 登录信息';
+  String get user_newProfileNoSignInTitle => '新配置文件不包含 HourBrowse 登录信息';
 
   @override
   String get user_newProfileNoSignInSubtitle =>
@@ -13635,7 +13641,7 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get user_accountDataRestoredTitle => 'WebLibre 账户数据将被恢复';
+  String get user_accountDataRestoredTitle => 'HourBrowse 账户数据将被恢复';
 
   @override
   String user_accountDataRestoredSubtitle(
@@ -13673,7 +13679,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get user_restoringBackupProgress => '正在恢复备份…';
 
   @override
-  String get user_closingToRestoreProgress => '正在关闭 WebLibre 以进行恢复…';
+  String get user_closingToRestoreProgress => '正在关闭 HourBrowse 以进行恢复…';
 
   @override
   String get user_actionRestore => '恢复';
@@ -13685,7 +13691,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String user_switchClosesReopensAs(String profileName) {
-    return 'WebLibre 将关闭，并以“$profileName”重新打开。';
+    return 'HourBrowse 将关闭，并以“$profileName”重新打开。';
   }
 
   @override
@@ -13744,7 +13750,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get user_quitBrowserDontAskAgainSavesQuitAndStart =>
-      '上方勾选的数据将在每次退出时以及每次启动 WebLibre 时删除。你可以在设置中更改这两项。';
+      '上方勾选的数据将在每次退出时以及每次启动 HourBrowse 时删除。你可以在设置中更改这两项。';
 
   @override
   String get user_quitBrowserDeleteDataTitle => '删除浏览数据';
@@ -14603,14 +14609,14 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get startup_haltMaintenanceBody =>
-      '之前运行时的备份、恢复或删除操作未完成。WebLibre 必须先完成它，才能打开任何配置文件。';
+      '之前运行时的备份、恢复或删除操作未完成。HourBrowse 必须先完成它，才能打开任何配置文件。';
 
   @override
   String get startup_haltUnavailableTitle => '启动尚未就绪';
 
   @override
   String startup_haltUnavailableBody(String reopenToContinue) {
-    return 'WebLibre 需要重启后才能选择配置文件。$reopenToContinue';
+    return 'HourBrowse 需要重启后才能选择配置文件。$reopenToContinue';
   }
 
   @override
@@ -14618,21 +14624,21 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get startup_haltProfileAccessBusyBody =>
-      '另一个 WebLibre 任务仍在使用此配置文件。请稍后重试。';
+      '另一个 HourBrowse 任务仍在使用此配置文件。请稍后重试。';
 
   @override
   String get startup_haltNoProfileTitle => '没有可用的配置文件';
 
   @override
   String get startup_haltNoProfileBody =>
-      'WebLibre 无法读取现有配置文件，也无法创建新的配置文件。存储空间可能已满或不可用。';
+      'HourBrowse 无法读取现有配置文件，也无法创建新的配置文件。存储空间可能已满或不可用。';
 
   @override
   String get startup_haltArbitrationFailedTitle => '无法确定要打开哪个配置文件';
 
   @override
   String startup_haltArbitrationFailedBody(String reopenToContinue) {
-    return 'WebLibre 不会猜测要使用哪个配置文件。$reopenToContinue';
+    return 'HourBrowse 不会猜测要使用哪个配置文件。$reopenToContinue';
   }
 
   @override
@@ -14642,7 +14648,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get startup_tryingAgain => '正在重试…';
 
   @override
-  String get startup_closeWebLibre => '关闭 WebLibre';
+  String get startup_closeWebLibre => '关闭 HourBrowse';
 
   @override
   String get startup_technicalDetails => '技术详情';
@@ -14655,7 +14661,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get startup_maintenanceNotRunnableUnsupported =>
-      '此任务由较新版本的 WebLibre 创建，无法在此运行。';
+      '此任务由较新版本的 HourBrowse 创建，无法在此运行。';
 
   @override
   String get startup_maintenanceNotRunnableNoDestination => '此备份没有记录目标文件夹。';
@@ -14665,11 +14671,11 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get startup_maintenanceNotRunnableRestoreHere =>
-      'WebLibre 无法在此启动界面中执行恢复。';
+      'HourBrowse 无法在此启动界面中执行恢复。';
 
   @override
   String get startup_maintenanceNotRunnableDeleteHere =>
-      'WebLibre 无法在此启动界面中删除配置文件。';
+      'HourBrowse 无法在此启动界面中删除配置文件。';
 
   @override
   String get startup_maintenanceRecoveredRestore => '已完成一次中断的恢复。';
@@ -14693,7 +14699,7 @@ class AppLocalizationsZh extends AppLocalizations {
     String nothingChanged,
     String reopenToContinue,
   ) {
-    return 'WebLibre 已无法安全地处理此配置文件。$nothingChanged$reopenToContinue';
+    return 'HourBrowse 已无法安全地处理此配置文件。$nothingChanged$reopenToContinue';
   }
 
   @override
@@ -14706,7 +14712,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get startup_maintenanceEvidenceDiscardedKept =>
-      '已舍弃中断记录。WebLibre 无法确定已保存的数据属于哪个配置文件，因此将其保留在设备上，而不是删除。';
+      '已舍弃中断记录。HourBrowse 无法确定已保存的数据属于哪个配置文件，因此将其保留在设备上，而不是删除。';
 
   @override
   String startup_maintenanceWrongPassword(String nothingChanged) {
@@ -14725,7 +14731,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String startup_maintenanceUnsupportedArchiveVersion(String nothingChanged) {
-    return '此备份文件由较新版本的 WebLibre 创建，无法在此读取。$nothingChanged';
+    return '此备份文件由较新版本的 HourBrowse 创建，无法在此读取。$nothingChanged';
   }
 
   @override
@@ -14757,7 +14763,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String startup_maintenanceBackupFolderFull(String nothingChanged) {
-    return '备份文件夹所在的存储空间已满。请在该处释放空间后重试，或打开 WebLibre 并将新的备份保存到其他文件夹。$nothingChanged';
+    return '备份文件夹所在的存储空间已满。请在该处释放空间后重试，或打开 HourBrowse 并将新的备份保存到其他文件夹。$nothingChanged';
   }
 
   @override
@@ -14766,22 +14772,22 @@ class AppLocalizationsZh extends AppLocalizations {
     String free,
     String nothingChanged,
   ) {
-    return '备份需要约 $required，但备份文件夹所在的存储空间仅剩 $free。请在该处释放空间后重试，或打开 WebLibre 并将新的备份保存到其他文件夹。$nothingChanged';
+    return '备份需要约 $required，但备份文件夹所在的存储空间仅剩 $free。请在该处释放空间后重试，或打开 HourBrowse 并将新的备份保存到其他文件夹。$nothingChanged';
   }
 
   @override
   String startup_maintenanceBackupFolderUnresponsive(String nothingChanged) {
-    return '备份文件夹所在的存储没有响应。请确认其可用（已连接；如果是云端文件夹，需处于联网状态）后重试，或打开 WebLibre 并将新的备份保存到其他文件夹。$nothingChanged';
+    return '备份文件夹所在的存储没有响应。请确认其可用（已连接；如果是云端文件夹，需处于联网状态）后重试，或打开 HourBrowse 并将新的备份保存到其他文件夹。$nothingChanged';
   }
 
   @override
   String startup_maintenanceBackupIncomplete(String nothingChanged) {
-    return '备份文件夹未收到完整的备份，因此未予保留。请重试。如果问题反复出现，请打开 WebLibre 并将新的备份保存到其他文件夹。$nothingChanged';
+    return '备份文件夹未收到完整的备份，因此未予保留。请重试。如果问题反复出现，请打开 HourBrowse 并将新的备份保存到其他文件夹。$nothingChanged';
   }
 
   @override
   String startup_maintenanceBackupWriteFailed(String nothingChanged) {
-    return '无法将备份写入该文件夹。该文件夹仍保持选中。请重试；如果仍然失败，请打开 WebLibre 并将新的备份保存到其他文件夹。$nothingChanged';
+    return '无法将备份写入该文件夹。该文件夹仍保持选中。请重试；如果仍然失败，请打开 HourBrowse 并将新的备份保存到其他文件夹。$nothingChanged';
   }
 
   @override
@@ -14789,12 +14795,12 @@ class AppLocalizationsZh extends AppLocalizations {
     String detail,
     String nothingChanged,
   ) {
-    return '无法将备份写入该文件夹（$detail）。该文件夹仍保持选中。请重试；如果仍然失败，请打开 WebLibre 并将新的备份保存到其他文件夹。$nothingChanged';
+    return '无法将备份写入该文件夹（$detail）。该文件夹仍保持选中。请重试；如果仍然失败，请打开 HourBrowse 并将新的备份保存到其他文件夹。$nothingChanged';
   }
 
   @override
   String startup_maintenanceBackupArchiveUnreadable(String nothingChanged) {
-    return '无法从 WebLibre 自身的存储中读取已完成的备份以将其复制到文件夹。请重试。$nothingChanged';
+    return '无法从 HourBrowse 自身的存储中读取已完成的备份以将其复制到文件夹。请重试。$nothingChanged';
   }
 
   @override
@@ -14828,14 +14834,14 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get startup_maintenanceMustFinish =>
-      '此任务必须完成后才能打开任何配置文件。在任务进行期间，WebLibre 会保持配置文件关闭。';
+      '此任务必须完成后才能打开任何配置文件。在任务进行期间，HourBrowse 会保持配置文件关闭。';
 
   @override
   String get startup_maintenanceNothingLeft => '没有需要完成的操作了。';
 
   @override
   String get startup_maintenanceCannotReadRecord =>
-      'WebLibre 发现了中断的配置文件操作，但无法读取其记录。';
+      'HourBrowse 发现了中断的配置文件操作，但无法读取其记录。';
 
   @override
   String get startup_maintenancePasswordLabel => '备份文件密码';
@@ -14868,14 +14874,14 @@ class AppLocalizationsZh extends AppLocalizations {
   String get startup_maintenanceDiscardAndContinueNoTasks => '舍弃记录并继续';
 
   @override
-  String get startup_maintenanceOpenWebLibreRetry => '打开 WebLibre';
+  String get startup_maintenanceOpenWebLibreRetry => '打开 HourBrowse';
 
   @override
-  String get startup_maintenanceOpenWebLibre => '打开 WebLibre';
+  String get startup_maintenanceOpenWebLibre => '打开 HourBrowse';
 
   @override
   String get startup_maintenanceTakesSeveralMinutes =>
-      '这可能需要几分钟。请保持 WebLibre 打开。';
+      '这可能需要几分钟。请保持 HourBrowse 打开。';
 
   @override
   String get startup_maintenanceThenAfterThisOne => '接下来';
@@ -14893,14 +14899,14 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get startup_maintenanceInterruptedUnreadable =>
-      '此操作在开始后被中断，且 WebLibre 无法读取它当时正在执行的内容。在处理该记录之前，无法再次运行。';
+      '此操作在开始后被中断，且 HourBrowse 无法读取它当时正在执行的内容。在处理该记录之前，无法再次运行。';
 
   @override
   String get startup_maintenanceDiscardDialogTitle => '舍弃中断记录？';
 
   @override
   String get startup_maintenanceDiscardDialogContent =>
-      'WebLibre 无法读取备份、恢复或删除操作停止时正在执行的内容。舍弃该记录后浏览器即可再次打开，但之后可能需要检查被替换的配置文件。\n\n如果配置文件缺失，WebLibre 会恢复替换前保存的数据。如果配置文件存在，WebLibre 会删除这些已保存的数据。如果 WebLibre 无法确定已保存的数据属于哪个配置文件，则会保留数据而不是删除。';
+      'HourBrowse 无法读取备份、恢复或删除操作停止时正在执行的内容。舍弃该记录后浏览器即可再次打开，但之后可能需要检查被替换的配置文件。\n\n如果配置文件缺失，HourBrowse 会恢复替换前保存的数据。如果配置文件存在，HourBrowse 会删除这些已保存的数据。如果 HourBrowse 无法确定已保存的数据属于哪个配置文件，则会保留数据而不是删除。';
 
   @override
   String get startup_maintenanceDiscardIt => '舍弃';
@@ -15024,7 +15030,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get startup_maintenanceRestoreCloneConsequence =>
-      '此恢复由较新版本的 WebLibre 创建，无法在此运行。';
+      '此恢复由较新版本的 HourBrowse 创建，无法在此运行。';
 
   @override
   String startup_maintenanceRestoreCloneActivity(String profileName) {
@@ -15052,7 +15058,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get startup_maintenanceUnknownConsequence =>
-      '此任务由较新版本的 WebLibre 创建，无法运行。';
+      '此任务由较新版本的 HourBrowse 创建，无法运行。';
 
   @override
   String get startup_maintenanceUnknownActivity => '正在处理…';

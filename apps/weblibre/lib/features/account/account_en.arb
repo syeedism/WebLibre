@@ -3,7 +3,7 @@
 
   "account_screenTitle": "WebLibre Account",
   "@account_screenTitle": {
-    "description": "Title of the settings screen for the WebLibre Account (the app's own optional online account for the supporter subscription, search credits and encrypted settings sync). WebLibre is the app name."
+    "description": "Title of the settings screen for the WebLibre Account (the app's own optional online account for the supporter subscription, search credits and encrypted settings sync). HourBrowse is the app name."
   },
   "account_searchHint": "Search account settings",
   "@account_searchHint": {
@@ -169,12 +169,12 @@
   "@account_adoptTitleUnusable": {
     "description": "Heading of the same card when the leftover sign-in is damaged."
   },
-  "account_adoptBodyUsable": "WebLibre kept a sign-in for {name} from before profiles had separate accounts. It is not from a backup, and nothing on this device records which profile it belonged to, so WebLibre will not guess.",
+  "account_adoptBodyUsable": "HourBrowse kept a sign-in for {name} from before profiles had separate accounts. It is not from a backup, and nothing on this device records which profile it belonged to, so HourBrowse will not guess.",
   "@account_adoptBodyUsable": {
     "description": "Body of the leftover sign-in card. name is the account's email or name, or \"a previous sign-in\".",
     "placeholders": { "name": { "type": "String" } }
   },
-  "account_adoptBodyUnusable": "WebLibre kept a sign-in from before profiles had separate accounts, but the saved data is damaged and cannot be used to sign in. Signing in again is the only way back; removing it clears this message.",
+  "account_adoptBodyUnusable": "HourBrowse kept a sign-in from before profiles had separate accounts, but the saved data is damaged and cannot be used to sign in. Signing in again is the only way back; removing it clears this message.",
   "@account_adoptBodyUnusable": {
     "description": "Body of the card when the leftover sign-in is damaged and can only be removed."
   },
@@ -225,9 +225,9 @@
   "@account_signingInEllipsis": {
     "description": "Progress text while sign-in is in progress."
   },
-  "account_completeSignInInApp": "Complete sign-in in WebLibre",
+  "account_completeSignInInApp": "Complete sign-in in HourBrowse",
   "@account_completeSignInInApp": {
-    "description": "Instruction under the sign-in progress: finish signing in on the web page opened in WebLibre."
+    "description": "Instruction under the sign-in progress: finish signing in on the web page opened in HourBrowse."
   },
   "account_tooltipSignOut": "Sign Out",
   "@account_tooltipSignOut": {
@@ -380,12 +380,12 @@
   },
   "account_syncKindStored": "{kind, select, weblibreSettings{Settings stored} geckoUserJs{Gecko Prefs stored} other{Snapshot stored}}",
   "@account_syncKindStored": {
-    "description": "Confirmation after uploading a snapshot. kind selects the kind of data: weblibreSettings is WebLibre's own settings, geckoUserJs the browser engine preferences. Translate each case; keep the case names unchanged.",
+    "description": "Confirmation after uploading a snapshot. kind selects the kind of data: weblibreSettings is HourBrowse's own settings, geckoUserJs the browser engine preferences. Translate each case; keep the case names unchanged.",
     "placeholders": { "kind": { "type": "String" } }
   },
   "account_syncKindSnapshotsTitle": "{kind, select, weblibreSettings{Settings Snapshots} geckoUserJs{Gecko Prefs Snapshots} other{Snapshots}}",
   "@account_syncKindSnapshotsTitle": {
-    "description": "Heading of a list of stored snapshots. kind selects the kind of data: weblibreSettings is WebLibre's own settings, geckoUserJs the browser engine preferences (Gecko is the engine's name). Translate each case; keep the case names unchanged.",
+    "description": "Heading of a list of stored snapshots. kind selects the kind of data: weblibreSettings is HourBrowse's own settings, geckoUserJs the browser engine preferences (Gecko is the engine's name). Translate each case; keep the case names unchanged.",
     "placeholders": { "kind": { "type": "String" } }
   },
   "account_storeCurrentTitle": "Store Current",
@@ -394,7 +394,7 @@
   },
   "account_storeCurrentSubtitle": "{kind, select, weblibreSettings{Encrypt and upload the current settings} geckoUserJs{Encrypt and upload the current Gecko prefs} other{Encrypt and upload the current data}}",
   "@account_storeCurrentSubtitle": {
-    "description": "Line under \"Store Current\". kind selects the kind of data: weblibreSettings is WebLibre's own settings, geckoUserJs the browser engine preferences. Translate each case; keep the case names unchanged.",
+    "description": "Line under \"Store Current\". kind selects the kind of data: weblibreSettings is HourBrowse's own settings, geckoUserJs the browser engine preferences. Translate each case; keep the case names unchanged.",
     "placeholders": { "kind": { "type": "String" } }
   },
   "account_noSnapshotsYet": "No snapshots stored yet",
@@ -408,7 +408,7 @@
   },
   "account_syncKindRestored": "{kind, select, weblibreSettings{Settings restored} geckoUserJs{Gecko Prefs restored} other{Snapshot restored}}",
   "@account_syncKindRestored": {
-    "description": "Confirmation after restoring a snapshot. kind selects the kind of data: weblibreSettings is WebLibre's own settings, geckoUserJs the browser engine preferences. Translate each case; keep the case names unchanged.",
+    "description": "Confirmation after restoring a snapshot. kind selects the kind of data: weblibreSettings is HourBrowse's own settings, geckoUserJs the browser engine preferences. Translate each case; keep the case names unchanged.",
     "placeholders": { "kind": { "type": "String" } }
   },
   "account_snapshotNotFound": "Snapshot not found",

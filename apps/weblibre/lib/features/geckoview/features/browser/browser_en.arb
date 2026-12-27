@@ -887,7 +887,7 @@
   },
   "browser_tabMoveFailed": "The tab was not moved. Try again.",
   "@browser_tabMoveFailed": {
-    "description": "Error message at the bottom of the screen when moving a tab into, or out of, a container that keeps its own cookies did nothing because WebLibre could not check whether the tab is locked (with \"Lock tab\"). Such a move reopens the tab. The tab is still where it was; trying again usually works."
+    "description": "Error message at the bottom of the screen when moving a tab into, or out of, a container that keeps its own cookies did nothing because HourBrowse could not check whether the tab is locked (with \"Lock tab\"). Such a move reopens the tab. The tab is still where it was; trying again usually works."
   },
   "browser_containerBeingDeleted": "This container is being deleted",
   "@browser_containerBeingDeleted": {
@@ -911,7 +911,7 @@
   },
   "browser_closeFailed": "Nothing was closed. Try again.",
   "@browser_closeFailed": {
-    "description": "Error message at the bottom of the screen when closing one or more tabs did nothing because WebLibre could not check which tabs are locked (with \"Lock tab\"). Every tab is still open; trying again usually works."
+    "description": "Error message at the bottom of the screen when closing one or more tabs did nothing because HourBrowse could not check which tabs are locked (with \"Lock tab\"). Every tab is still open; trying again usually works."
   },
   "browser_lockedTabsKept": "{count, plural, =1{This tab is locked} other{{count} locked tabs were kept}}",
   "@browser_lockedTabsKept": {
@@ -1083,23 +1083,23 @@
   },
   "browser_resumeSharedWithFrozen": "An isolated tab of another frozen container shares this container's storage. Resume that container first.",
   "@browser_resumeSharedWithFrozen": {
-    "description": "Short message at the bottom of the screen: the container was not resumed because an isolated tab in another container that is still frozen uses the same cookie storage; resuming this one would let that tab run. This happens only after WebLibre restored frozen containers from a damaged record."
+    "description": "Short message at the bottom of the screen: the container was not resumed because an isolated tab in another container that is still frozen uses the same cookie storage; resuming this one would let that tab run. This happens only after HourBrowse restored frozen containers from a damaged record."
   },
   "browser_freezeRecoveryPending": "Frozen containers are being restored. Try again in a moment.",
   "@browser_freezeRecoveryPending": {
-    "description": "Short message at the bottom of the screen: freezing or resuming is not possible yet because, after a damaged record was found, WebLibre is restoring which containers are frozen."
+    "description": "Short message at the bottom of the screen: freezing or resuming is not possible yet because, after a damaged record was found, HourBrowse is restoring which containers are frozen."
   },
-  "browser_freezeWindowsUnknown": "The container was not frozen because WebLibre could not check which web apps and custom tabs use its storage. Try again.",
+  "browser_freezeWindowsUnknown": "The container was not frozen because HourBrowse could not check which web apps and custom tabs use its storage. Try again.",
   "@browser_freezeWindowsUnknown": {
-    "description": "Short message at the bottom of the screen when freezing a container (\"Freeze\" stops a container's background activity until it is resumed) stopped before anything was frozen, because WebLibre could not read its record of which web apps (installed sites opened in their own window) and custom tabs (links from other apps opened in a WebLibre window) use isolated storage of the container. Freezing again tries again."
+    "description": "Short message at the bottom of the screen when freezing a container (\"Freeze\" stops a container's background activity until it is resumed) stopped before anything was frozen, because HourBrowse could not read its record of which web apps (installed sites opened in their own window) and custom tabs (links from other apps opened in a HourBrowse window) use isolated storage of the container. Freezing again tries again."
   },
   "browser_undoWaitsForSiteData": "This tab can't come back until its site data is deleted",
   "@browser_undoWaitsForSiteData": {
-    "description": "Short message at the bottom of the screen after the user pressed Undo for a closed tab: the tab is not reopened, because the cookies and site data of the storage it ran in are waiting to be deleted (WebLibre retries that at every start)."
+    "description": "Short message at the bottom of the screen after the user pressed Undo for a closed tab: the tab is not reopened, because the cookies and site data of the storage it ran in are waiting to be deleted (HourBrowse retries that at every start)."
   },
-  "browser_resumeFreezeStateUnknown": "The container was not resumed because WebLibre could not check what is frozen. Try again.",
+  "browser_resumeFreezeStateUnknown": "The container was not resumed because HourBrowse could not check what is frozen. Try again.",
   "@browser_resumeFreezeStateUnknown": {
-    "description": "Short message at the bottom of the screen when resuming a frozen container stopped before anything was lifted, because WebLibre could not read its record of which storage is frozen (\"Freeze\" stops a container's background activity until it is resumed). The container stays frozen; resuming again tries again."
+    "description": "Short message at the bottom of the screen when resuming a frozen container stopped before anything was lifted, because HourBrowse could not read its record of which storage is frozen (\"Freeze\" stops a container's background activity until it is resumed). The container stays frozen; resuming again tries again."
   },
   "browser_freezeBusy": "This container is busy. Try again in a moment.",
   "@browser_freezeBusy": {
@@ -1137,7 +1137,7 @@
   },
   "browser_freezeFailedNotPersisted": "The frozen state could not be saved, so the container was not frozen",
   "@browser_freezeFailedNotPersisted": {
-    "description": "Short message at the bottom of the screen: WebLibre could not write the record of the freeze to storage, so it did not start."
+    "description": "Short message at the bottom of the screen: HourBrowse could not write the record of the freeze to storage, so it did not start."
   },
   "browser_freezeFailedQuiescence": "Freeze incomplete: some activity did not stop in time. New activity is blocked; resume or try again.",
   "@browser_freezeFailedQuiescence": {
@@ -1254,28 +1254,28 @@
   },
   "browser_containerFrozenToBeSafeLabel": "Frozen to be safe after a damaged record",
   "@browser_containerFrozenToBeSafeLabel": {
-    "description": "State of a container under its Resume entry and on the containers screen, when WebLibre froze it itself because its record of frozen containers was found damaged. The user resumes it when they want its sites to run again."
+    "description": "State of a container under its Resume entry and on the containers screen, when HourBrowse froze it itself because its record of frozen containers was found damaged. The user resumes it when they want its sites to run again."
   },
   "browser_frozenToBeSafeTitle": "Containers frozen to be safe",
   "@browser_frozenToBeSafeTitle": {
-    "description": "Title of the dialog shown once after WebLibre found its record of which containers are frozen damaged, and froze every container with its own cookie storage."
+    "description": "Title of the dialog shown once after HourBrowse found its record of which containers are frozen damaged, and froze every container with its own cookie storage."
   },
-  "browser_frozenToBeSafeContent": "{count, plural, =1{WebLibre's record of which containers are frozen was damaged, so to be safe it froze the container that has its own cookie storage. Resume it when you want its sites to run again.} other{WebLibre's record of which containers are frozen was damaged, so to be safe it froze all {count} containers that have their own cookie storage. Resume each one when you want its sites to run again.}}",
+  "browser_frozenToBeSafeContent": "{count, plural, =1{HourBrowse's record of which containers are frozen was damaged, so to be safe it froze the container that has its own cookie storage. Resume it when you want its sites to run again.} other{HourBrowse's record of which containers are frozen was damaged, so to be safe it froze all {count} containers that have their own cookie storage. Resume each one when you want its sites to run again.}}",
   "@browser_frozenToBeSafeContent": {
-    "description": "Text of the dialog shown once after WebLibre found its record of frozen containers damaged. A frozen container's tabs stay unloaded and its sites cannot run in the background until it is resumed.",
+    "description": "Text of the dialog shown once after HourBrowse found its record of frozen containers damaged. A frozen container's tabs stay unloaded and its sites cannot run in the background until it is resumed.",
     "placeholders": { "count": { "type": "int" } }
   },
   "browser_frozenToBeSafeShowContainers": "Show containers",
   "@browser_frozenToBeSafeShowContainers": {
     "description": "Button of the dialog about containers frozen to be safe: open the list of containers, where each can be resumed."
   },
-  "browser_freezeRecoveryFailed": "WebLibre could not restore which containers are frozen, so every container stays frozen for now",
+  "browser_freezeRecoveryFailed": "HourBrowse could not restore which containers are frozen, so every container stays frozen for now",
   "@browser_freezeRecoveryFailed": {
     "description": "Short message at the bottom of the screen with a Retry button: after a damaged record was found, restoring which containers are frozen did not finish. Until it does, the sites of every container with its own storage stay blocked."
   },
   "browser_containerDeletionNotFinished": "Deleting {container} did not finish, so it is still there",
   "@browser_containerDeletionNotFinished": {
-    "description": "Short message at the bottom of the screen at start: WebLibre was closed while a frozen container was being deleted, before anything was removed, so the container is back as it was. container is the container's name, chosen by the user.",
+    "description": "Short message at the bottom of the screen at start: HourBrowse was closed while a frozen container was being deleted, before anything was removed, so the container is back as it was. container is the container's name, chosen by the user.",
     "placeholders": { "container": { "type": "String" } }
   },
   "browser_pinTab": "Pin tab",

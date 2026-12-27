@@ -28,6 +28,7 @@ import 'package:flutter_mozilla_components/flutter_mozilla_components.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 import 'package:rxdart/rxdart.dart';
 import 'package:weblibre/core/logger.dart';
+import 'package:weblibre/core/providers/device_info.dart';
 import 'package:weblibre/features/geckoview/features/preferences/data/models/preference_setting.dart';
 import 'package:weblibre/features/geckoview/features/preferences/data/repositories/preference_migrations.dart';
 import 'package:weblibre/features/geckoview/features/tabs/utils/setting_groups_serializer.dart';
@@ -37,7 +38,7 @@ part 'preference_settings.g.dart';
 
 const _preferenceMigrationVersionKey = 'preferenceMigrationVersion';
 const _preferenceMigrationPartitionKey = 'preferenceMigration';
-const _preferenceMigrationSchemaVersion = 5;
+const _preferenceMigrationSchemaVersion = 6;
 const _mainProcessDisableJitPref =
     'javascript.options.main_process_disable_jit';
 
@@ -55,6 +56,31 @@ const _retiredPrefs = [
   // ship, so it never did anything here.
   'browser.sessionstore.privacy_level',
 ];
+
+/// Hardening values HourBrowse no longer applies by default because they make
+/// browsing slow and memory hungry on ordinary phones: a content process for
+/// every site with up to four per origin, and no regexp or WebAssembly
+/// optimizing JIT. They are still offered as opt-in switches in the hardening
+/// settings. Resetting hands profiles that already applied them back to
+/// Gecko's defaults (isolation of high-value sites only, JITs on).
+const _heavyHardeningPrefs = [
+  'fission.webContentIsolationStrategy',
+  'dom.ipc.processCount.webIsolated',
+  'javascript.options.native_regexp',
+  'javascript.options.wasm_optimizingjit',
+];
+
+/// Engine defaults for phones with little memory (see
+/// [AndroidDeviceInfoData.isLowMemory]). Applied to Gecko's default branch on
+/// every start, so a value the user set in about:config still wins.
+const _lowMemoryEnginePrefs = <String, Object>{
+  // Don't keep whole pages in memory for instant back/forward.
+  'browser.sessionhistory.max_total_viewers': 0,
+  // Cap decoded images at 128 MiB instead of a quarter of the phone's RAM.
+  'image.mem.surfacecache.max_size_kb': 131072,
+  // Cap the in-memory network cache at 16 MiB instead of sizing it from RAM.
+  'browser.cache.memory.capacity': 16384,
+};
 
 /// Preferences nothing in Gecko 159 reads any more, dropped from
 /// `settings.json` together. Same reasoning as [_retiredPrefs]; a separate
@@ -138,6 +164,7 @@ class StartupPreferenceEnforcementService
         ..._restoredGeckoDefaults,
       ]),
       4: () => _prefManager.resetPrefs(_retiredGecko162Prefs),
+      5: () => _prefManager.resetPrefs(_heavyHardeningPrefs),
     },
   );
 
@@ -146,6 +173,7 @@ class StartupPreferenceEnforcementService
   /// they reach existing profiles without a migration, leave nothing behind
   /// once dropped, and yield to a user-branch value of the same preference.
   Future<void> _applyEngineBaseline(Map<String, dynamic> content) async {
+    final lowMemory = await _isLowMemoryDevice();
     final prefs = {
       for (final group in deserializePreferenceSettingGroups(
         PreferencePartition.system,
@@ -153,6 +181,7 @@ class StartupPreferenceEnforcementService
       ).values)
         for (final entry in group.settings.entries)
           entry.key: entry.value.value,
+      if (lowMemory) ..._lowMemoryEnginePrefs,
     };
 
     if (prefs.isEmpty) {
@@ -167,6 +196,16 @@ class StartupPreferenceEnforcementService
         error: e,
         stackTrace: s,
       );
+    }
+  }
+
+  Future<bool> _isLowMemoryDevice() async {
+    try {
+      final info = await ref.read(androidDeviceInfoProvider.future);
+      return info?.isLowMemory ?? false;
+    } catch (e, s) {
+      logger.w('Could not read the device memory', error: e, stackTrace: s);
+      return false;
     }
   }
 
